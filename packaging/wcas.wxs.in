@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="Cyberdeck App Store for Windows" Language="1033" Version="@VERSION@" Manufacturer="VeteranPrepper" UpgradeCode="6F1C2B7E-4D3A-4E8B-9A51-2C7D8E9F0A11">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perUser" Description="Cyberdeck App Store for Windows @VERSION@" Comments="Free. https://www.veteranprepper.org/p/why-its-free.html" />
+    <!-- amus: always overwrite the exe and docs, so installing this MSI over an earlier 1.0.0 build
+         (same file version, older or newer file date) still replaces the program file. -->
+    <Property Id="REINSTALLMODE" Value="amus" />
+    <MajorUpgrade AllowSameVersionUpgrades="yes" DowngradeErrorMessage="A newer version of Cyberdeck App Store for Windows is already on this PC." />
+    <MediaTemplate EmbedCab="yes" />
+    <Icon Id="AppIcon" SourceFile="@ICON@" />
+    <Property Id="ARPPRODUCTICON" Value="AppIcon" />
+    <Property Id="ARPURLINFOABOUT" Value="https://www.veteranprepper.org" />
+    <Property Id="ARPHELPLINK" Value="https://www.veteranprepper.org/p/why-its-free.html" />
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="LocalAppDataFolder">
+        <Directory Id="ProgramsDir" Name="Programs">
+          <Directory Id="INSTALLDIR" Name="Cyberdeck App Store for Windows">
+            <Component Id="MainExe" Guid="1B7E5C20-8A4F-4D61-B3E2-5F9A0C1D2E31" Win64="yes">
+              <File Id="MainExeFile" Source="@EXE@" Name="CyberdeckAppStoreWindows.exe" KeyPath="yes" />
+            </Component>
+            <Component Id="Docs" Guid="2C8F6D31-9B50-4E72-84F3-6A0B1D2E3F42" Win64="yes">
+              <File Id="ReadmeFile" Source="@README@" Name="README.md" KeyPath="yes" />
+              <File Id="LicenseFile" Source="@LICENSE@" Name="LICENSE.txt" />
+            </Component>
+          </Directory>
+        </Directory>
+      </Directory>
+      <Directory Id="ProgramMenuFolder">
+        <Directory Id="AppMenuDir" Name="Cyberdeck App Store for Windows">
+          <Component Id="StartMenuShortcut" Guid="3D9A7E42-AC61-4F83-9504-7B1C2E3F4A53" Win64="yes">
+            <Shortcut Id="AppShortcut" Name="Cyberdeck App Store for Windows" Description="Cyberdeck apps and winget packages for Windows" Target="[INSTALLDIR]CyberdeckAppStoreWindows.exe" WorkingDirectory="INSTALLDIR" Icon="AppIcon" />
+            <RemoveFolder Id="RemoveAppMenuDir" On="uninstall" />
+            <RegistryValue Root="HKCU" Key="Software\VeteranPrepper\CyberdeckAppStoreWindows" Name="installed" Type="integer" Value="1" KeyPath="yes" />
+          </Component>
+        </Directory>
+      </Directory>
+    </Directory>
+
+    <Feature Id="Main" Title="Cyberdeck App Store for Windows" Level="1">
+      <ComponentRef Id="MainExe" />
+      <ComponentRef Id="Docs" />
+      <ComponentRef Id="StartMenuShortcut" />
+    </Feature>
+  </Product>
+</Wix>

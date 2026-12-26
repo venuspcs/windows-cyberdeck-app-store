@@ -1,0 +1,1264 @@
+{
+  "schema": "unified-release-catalog/1",
+  "generated_at": "2026-12-26T11:59:12-06:00",
+  "publisher": "VeteranPrepper",
+  "why_its_free": "https://www.veteranprepper.org/p/why-its-free.html",
+  "signature": {
+    "algorithm": "Ed25519",
+    "format": "detached 64-byte raw signature in release-catalog.json.sig over the exact bytes of release-catalog.json",
+    "public_key": "keys/catalog-signing.pub"
+  },
+  "count": 28,
+  "products": [
+    {
+      "id": "aime",
+      "name": "AIME",
+      "type": "software",
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "version": "3.5.0",
+      "repo": "https://github.com/venuspcs/aime",
+      "homepage": "https://www.veteranprepper.org/p/aime-offline-ai-agent.html",
+      "download_url": "https://github.com/venuspcs/aime/releases/download/v3.5.0/AIME-3.5.0-x86_64.flatpak",
+      "install_method": "flatpak install --user ./AIME-3.5.0-x86_64.flatpak (Linux); run the MSI (Windows)",
+      "update_check": {
+        "method": "github-release",
+        "repo": "venuspcs/aime",
+        "latest_version": "3.5.0"
+      },
+      "sha256": "3f484561c05ecabfb5530c101a86899c84105506f5f7dc2779b6def23cf34a3d",
+      "artifacts": [
+        {
+          "name": "AIME-3.5.0-x86_64.flatpak",
+          "platform": "linux",
+          "arch": "x86_64",
+          "format": "flatpak-bundle",
+          "url": "https://github.com/venuspcs/aime/releases/download/v3.5.0/AIME-3.5.0-x86_64.flatpak",
+          "sha256": "3f484561c05ecabfb5530c101a86899c84105506f5f7dc2779b6def23cf34a3d",
+          "size": 371579584
+        },
+        {
+          "name": "AIME-3.5.0-aarch64.flatpak",
+          "platform": "linux",
+          "arch": "aarch64",
+          "format": "flatpak-bundle",
+          "url": "https://github.com/venuspcs/aime/releases/download/v3.5.0/AIME-3.5.0-aarch64.flatpak",
+          "sha256": "88e8db64e74ecf7129db772c5b8af3ea2793e50df02461e4ef517a96944265b6",
+          "size": 351435536
+        },
+        {
+          "name": "AIME-3.5.0-win-x64.msi",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "msi",
+          "url": "https://github.com/venuspcs/aime/releases/download/v3.5.0/AIME-3.5.0-win-x64.msi",
+          "sha256": "732b375705aa0a06dbb707c7e3290bbdb68556218cfaf3fc63f9166e3cec2570",
+          "size": 322242048
+        },
+        {
+          "name": "AIME-3.5.0-win-x64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "url": "https://github.com/venuspcs/aime/releases/download/v3.5.0/AIME-3.5.0-win-x64.zip",
+          "sha256": "bdc5186fed5d7e3ebe576138a6e6ce47d077dc7ee2e8f9c226df820427f04f78",
+          "size": 304826680
+        }
+      ],
+      "license": "Free",
+      "summary": "Offline AI agent that runs on your own computer.",
+      "store": {
+        "suite": true,
+        "kind": "flatpak",
+        "flatpak_id": "io.github.venuspcs.AIME"
+      },
+      "release_tag": "v3.5.0",
+      "release_url": "https://github.com/venuspcs/aime/releases/tag/v3.5.0",
+      "published_at": "2026-12-26T14:34:28Z",
+      "prerelease": false
+    },
+    {
+      "id": "cyberdeck-app-store",
+      "name": "Cyberdeck App Store",
+      "type": "software",
+      "platforms": [
+        "linux"
+      ],
+      "version": "1.0.2",
+      "repo": "https://github.com/venuspcs/cyberdeck-app-store",
+      "homepage": "https://www.veteranprepper.org/p/cyberdeck-os.html",
+      "download_url": "https://github.com/venuspcs/cyberdeck-app-store/releases/download/v1.0.2/cyberdeck-app-store_1.0.2_all.deb",
+      "install_method": "sudo apt install ./cyberdeck-app-store_1.0.2_all.deb",
+      "update_check": {
+        "method": "github-release",
+        "repo": "venuspcs/cyberdeck-app-store",
+        "latest_version": "1.0.2"
+      },
+      "sha256": "9ad4950af4dc1c86c31924bb10009ad4819f655002cd26ce8fc4e5668bd38da8",
+      "artifacts": [
+        {
+          "name": "cyberdeck-app-store_1.0.2_all.deb",
+          "platform": "linux",
+          "arch": "all",
+          "format": "deb",
+          "url": "https://github.com/venuspcs/cyberdeck-app-store/releases/download/v1.0.2/cyberdeck-app-store_1.0.2_all.deb",
+          "sha256": "9ad4950af4dc1c86c31924bb10009ad4819f655002cd26ce8fc4e5668bd38da8",
+          "size": 109548
+        },
+        {
+          "name": "cyberdeck-app-store-1.0.2-user.tar.gz",
+          "platform": "linux",
+          "arch": "all",
+          "format": "tar-installer",
+          "url": "https://github.com/venuspcs/cyberdeck-app-store/releases/download/v1.0.2/cyberdeck-app-store-1.0.2-user.tar.gz",
+          "sha256": "f3f9e55b47907b02ff422759eff7e88b0988bedca21c479586c3523042351372",
+          "size": 118971
+        }
+      ],
+      "license": "Free",
+      "summary": "Apps, app updates and system updates for Cyberdeck OS in one place.",
+      "store": {
+        "suite": true,
+        "kind": "deb"
+      },
+      "release_tag": "v1.0.2",
+      "release_url": "https://github.com/venuspcs/cyberdeck-app-store/releases/tag/v1.0.2",
+      "published_at": "2026-12-26T17:57:25Z",
+      "prerelease": false
+    },
+    {
+      "id": "cybernas",
+      "name": "CyberNAS",
+      "type": "software",
+      "platforms": [
+        "linux"
+      ],
+      "version": "1.0.0",
+      "repo": "https://github.com/venuspcs/cybernas",
+      "homepage": "https://www.veteranprepper.org/p/cybernas-free-home-server-and-nas-for.html",
+      "download_url": "https://github.com/venuspcs/cybernas/releases/download/v1.0.0/CyberNAS-1.0.0-linux-x86_64.tar.gz",
+      "install_method": "Unpack the archive and run its installer for your user account",
+      "update_check": {
+        "method": "github-release",
+        "repo": "venuspcs/cybernas",
+        "latest_version": "1.0.0"
+      },
+      "sha256": "873d51c467928886d21940d294330c056dcf731752708e1b082b7e8f8041d525",
+      "artifacts": [
+        {
+          "name": "CyberNAS-1.0.0-linux-x86_64.tar.gz",
+          "platform": "linux",
+          "arch": "x86_64",
+          "format": "tar-installer",
+          "url": "https://github.com/venuspcs/cybernas/releases/download/v1.0.0/CyberNAS-1.0.0-linux-x86_64.tar.gz",
+          "sha256": "873d51c467928886d21940d294330c056dcf731752708e1b082b7e8f8041d525",
+          "size": 87502
+        },
+        {
+          "name": "CyberNAS-1.0.0-linux-arm64.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar-installer",
+          "url": "https://github.com/venuspcs/cybernas/releases/download/v1.0.0/CyberNAS-1.0.0-linux-arm64.tar.gz",
+          "sha256": "d5ca2251289d7fa1066d14808eedbecf4f6ae2f89f7e555aa267aa31f233e38d",
+          "size": 87511
+        },
+        {
+          "name": "CyberNAS-1.0.0-raspberry-pi-5.tar.gz",
+          "platform": "linux",
+          "arch": "pi5",
+          "format": "tar-installer",
+          "url": "https://github.com/venuspcs/cybernas/releases/download/v1.0.0/CyberNAS-1.0.0-raspberry-pi-5.tar.gz",
+          "sha256": "d432a3d2f630be34ca0809de3104dc781ef4296516ca94bc0078bcd4b479931e",
+          "size": 87517
+        }
+      ],
+      "license": "Free",
+      "summary": "Free home NAS manager for Linux.",
+      "store": {
+        "suite": true,
+        "kind": "archive"
+      },
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/venuspcs/cybernas/releases/tag/v1.0.0",
+      "published_at": "2026-12-17T15:20:44Z",
+      "prerelease": false
+    },
+    {
+      "id": "cybershield",
+      "name": "CyberShield",
+      "type": "software",
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "version": "1.4.1",
+      "repo": "https://github.com/venuspcs/cybershield",
+      "homepage": "https://www.veteranprepper.org/p/cybershield-10-free-security-for.html",
+      "download_url": "https://github.com/venuspcs/cybershield/releases/download/v1.4.1/CyberShield-1.4.1-x86_64.flatpak",
+      "install_method": "flatpak install --user ./CyberShield-1.4.1-x86_64.flatpak (Linux); run the setup exe (Windows)",
+      "update_check": {
+        "method": "github-release",
+        "repo": "venuspcs/cybershield",
+        "latest_version": "1.4.1"
+      },
+      "sha256": "76058c5aba220888f0947837693f559ece87b6019dcce037bba995559e6d335b",
+      "artifacts": [
+        {
+          "name": "CyberShield-1.4.1-x86_64.flatpak",
+          "platform": "linux",
+          "arch": "x86_64",
+          "format": "flatpak-bundle",
+          "url": "https://github.com/venuspcs/cybershield/releases/download/v1.4.1/CyberShield-1.4.1-x86_64.flatpak",
+          "sha256": "76058c5aba220888f0947837693f559ece87b6019dcce037bba995559e6d335b",
+          "size": 51600264
+        },
+        {
+          "name": "CyberShield-1.4.1-aarch64.flatpak",
+          "platform": "linux",
+          "arch": "aarch64",
+          "format": "flatpak-bundle",
+          "url": "https://github.com/venuspcs/cybershield/releases/download/v1.4.1/CyberShield-1.4.1-aarch64.flatpak",
+          "sha256": "f54dff214cd7346564d27a73268deeaf7ce6ea0905bc83ba9d2c50db6f07cd40",
+          "size": 49974064
+        },
+        {
+          "name": "CyberShield-1.4.1-windows-x64-setup.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "url": "https://github.com/venuspcs/cybershield/releases/download/v1.4.1/CyberShield-1.4.1-windows-x64-setup.exe",
+          "sha256": "fd67fc72e64dbd43191b58b56da5559631c066aeeb2d01bdc675c26e57722eeb",
+          "size": 32346888
+        },
+        {
+          "name": "CyberShield-1.4.1-windows-arm64-setup.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "url": "https://github.com/venuspcs/cybershield/releases/download/v1.4.1/CyberShield-1.4.1-windows-arm64-setup.exe",
+          "sha256": "ed81739b4cd4bf8c6e08840858e246d504d25139f1700e801afcf92eec35f85e",
+          "size": 25330350
+        }
+      ],
+      "license": "Free",
+      "summary": "Free security app: malware scans, firewall, break-in alerts and rootkit check.",
+      "store": {
+        "suite": true,
+        "kind": "flatpak",
+        "flatpak_id": "io.github.venuspcs.CyberShield"
+      },
+      "release_tag": "v1.4.1",
+      "release_url": "https://github.com/venuspcs/cybershield/releases/tag/v1.4.1",
+      "published_at": "2026-12-18T10:43:29Z",
+      "prerelease": false
+    },
+    {
+      "id": "cybervault",
+      "name": "CyberVault",
+      "type": "software",
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "version": "1.0.0",
+      "repo": "https://github.com/venuspcs/cybervault",
+      "homepage": "https://github.com/venuspcs/cybervault",
+      "download_url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-linux-x86_64.tar.gz",
+      "install_method": "sudo apt install ./cybervault_1.0.0_amd64.deb, or unpack the portable archive and run ./launch-cybervault.sh",
+      "update_check": {
+        "method": "github-release",
+        "repo": "venuspcs/cybervault",
+        "latest_version": "1.0.0"
+      },
+      "sha256": "3d3864843d2ebaeb926813533e60b038f5c44dccbd54233122763d6c326a5dbc",
+      "artifacts": [
+        {
+          "name": "cybervault_1.0.0_amd64.deb",
+          "platform": "linux",
+          "arch": "amd64",
+          "format": "deb",
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/cybervault_1.0.0_amd64.deb",
+          "sha256": "1845041a9d3545ef0b446e8f994d0399126f9be4417bf69a69c5e6461d41c448",
+          "size": 5767336
+        },
+        {
+          "name": "CyberVault-1.0.0-linux-x86_64.tar.gz",
+          "platform": "linux",
+          "arch": "x86_64",
+          "format": "tar-installer",
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-linux-x86_64.tar.gz",
+          "sha256": "3d3864843d2ebaeb926813533e60b038f5c44dccbd54233122763d6c326a5dbc",
+          "size": 10190321
+        },
+        {
+          "name": "CyberVault-1.0.0-linux-arm64.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar-installer",
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-linux-arm64.tar.gz",
+          "sha256": "a5bb035fdacfa280dbde130ad5d3998adde0ef1e28b11c3b6774a4a5e6c31fde",
+          "size": 9829953
+        },
+        {
+          "name": "CyberVault-1.0.0-linux-x86_64-store.tar.gz",
+          "platform": "linux",
+          "arch": "x86_64",
+          "format": "tar-installer",
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-linux-x86_64-store.tar.gz",
+          "sha256": "d538d804a12379f3eebba54484af27f652549189fb782b7dd6f4f403a129bb1f",
+          "size": 10191042
+        },
+        {
+          "name": "CyberVault-1.0.0-linux-arm64-store.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar-installer",
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-linux-arm64-store.tar.gz",
+          "sha256": "1bad5c480bdf0518a4cdd26b60fc626eec6dbd40f1a1b6d6204ee4a763466253",
+          "size": 9831299
+        },
+        {
+          "name": "CyberVault-1.0.0-windows-x64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-windows-x64.zip",
+          "sha256": "d6ec985b5276d116762f80f0be0a99dffcf8213726926768c3ec0090f259e85f",
+          "size": 10201944
+        },
+        {
+          "name": "CyberVault-1.0.0-windows-arm64.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-windows-arm64.zip",
+          "sha256": "bd3cf22aa74e872c0dd44c82c74e48dc80be927c9910988f42d140eb30d038a8",
+          "size": 9809105
+        }
+      ],
+      "license": "Free",
+      "summary": "Free encrypted backup and restore suite for Linux and Windows.",
+      "store": {
+        "suite": true,
+        "kind": "archive"
+      },
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/venuspcs/cybervault/releases/tag/v1.0.0",
+      "published_at": "2026-12-26T16:16:55Z",
+      "prerelease": false
+    },
+    {
+      "id": "humanity-ascends",
+      "name": "Humanity Ascends",
+      "type": "software",
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "version": "0.2.5",
+      "repo": "https://github.com/venuspcs/humanity-ascends-beta",
+      "homepage": "https://www.veteranprepper.org/p/games.html",
+      "download_url": "https://github.com/venuspcs/humanity-ascends-beta/releases/download/v0.2.5-beta/HumanityAscends-v0.2.5-beta-linux-x86_64.tar.gz",
+      "install_method": "Unpack the archive and run the game",
+      "update_check": {
+        "method": "github-release",
+        "repo": "venuspcs/humanity-ascends-beta",
+        "latest_version": "0.2.5"
+      },
+      "sha256": "e860fb08c1e94c4ce39656b94f505f3b7330d8f2da7bd6af602ee84197a29c29",
+      "artifacts": [
+        {
+          "name": "HumanityAscends-v0.2.5-beta-linux-x86_64.tar.gz",
+          "platform": "linux",
+          "arch": "x86_64",
+          "format": "tar",
+          "url": "https://github.com/venuspcs/humanity-ascends-beta/releases/download/v0.2.5-beta/HumanityAscends-v0.2.5-beta-linux-x86_64.tar.gz",
+          "sha256": "e860fb08c1e94c4ce39656b94f505f3b7330d8f2da7bd6af602ee84197a29c29",
+          "size": 56685315
+        },
+        {
+          "name": "HumanityAscends-v0.2.5-beta-windows-x86_64.zip",
+          "platform": "windows",
+          "arch": "x86_64",
+          "format": "zip",
+          "url": "https://github.com/venuspcs/humanity-ascends-beta/releases/download/v0.2.5-beta/HumanityAscends-v0.2.5-beta-windows-x86_64.zip",
+          "sha256": "21a2c7ff5cc468c5a2a3e73bc324a337c2c89b12cf0d2ab7d9a337052ee75caf",
+          "size": 62752030
+        }
+      ],
+      "license": "Free public beta",
+      "summary": "Humanity Ascends public beta, an indie strategy game.",
+      "store": {
+        "suite": false,
+        "kind": "link"
+      },
+      "release_tag": "v0.2.5-beta",
+      "release_url": "https://github.com/venuspcs/humanity-ascends-beta/releases/tag/v0.2.5-beta",
+      "published_at": "2026-12-21T22:18:16Z",
+      "prerelease": true
+    },
+    {
+      "id": "linmuse",
+      "name": "LinMuse.ai",
+      "type": "software",
+      "platforms": [
+        "linux"
+      ],
+      "version": "0.1.0",
+      "repo": "https://github.com/venuspcs/linmuse",
+      "homepage": "https://github.com/venuspcs/linmuse",
+      "download_url": "https://github.com/venuspcs/linmuse/releases/download/v0.1.0/ai.linmuse.LinMuse.flatpak",
+      "install_method": "flatpak install --user ./ai.linmuse.LinMuse.flatpak",
+      "update_check": {
+        "method": "github-release",
+        "repo": "venuspcs/linmuse",
+        "latest_version": "0.1.0"
+      },
+      "sha256": "05cf9f74419929adafea28117c66e839f52cfd6e44a76f876d3aaeb72df5f34c",
+      "artifacts": [
+        {
+          "name": "ai.linmuse.LinMuse.flatpak",
+          "platform": "linux",
+          "arch": "x86_64",
+          "format": "flatpak-bundle",
+          "url": "https://github.com/venuspcs/linmuse/releases/download/v0.1.0/ai.linmuse.LinMuse.flatpak",
+          "sha256": "05cf9f74419929adafea28117c66e839f52cfd6e44a76f876d3aaeb72df5f34c",
+          "size": 76917400
+        }
+      ],
+      "license": "Free",
+      "summary": "Free, unofficial Linux desktop client for Muse.",
+      "store": {
+        "suite": true,
+        "kind": "flatpak",
+        "flatpak_id": "ai.linmuse.LinMuse"
+      },
+      "release_tag": "v0.1.0",
+      "release_url": "https://github.com/venuspcs/linmuse/releases/tag/v0.1.0",
+      "published_at": "2026-12-26T12:26:24Z",
+      "prerelease": false
+    },
+    {
+      "id": "rootvault",
+      "name": "RootVault",
+      "type": "software",
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "version": "2.2.1",
+      "repo": "https://github.com/venuspcs/rootvault",
+      "homepage": "https://www.veteranprepper.org/p/social-media-signature.html#rootvault",
+      "download_url": "https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-linux-x86_64.tar.gz",
+      "install_method": "Unpack the archive and run the installer (Linux); run the MSI (Windows)",
+      "update_check": {
+        "method": "github-release",
+        "repo": "venuspcs/rootvault",
+        "latest_version": "2.2.1"
+      },
+      "sha256": "ec5994359dbc5c1904ed1d1cd2c9f1c5c04cbcd1ecde1ee3a1fb1898031a78ae",
+      "artifacts": [
+        {
+          "name": "RootVault-2.2.1-linux-x86_64.tar.gz",
+          "platform": "linux",
+          "arch": "x86_64",
+          "format": "tar-installer",
+          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-linux-x86_64.tar.gz",
+          "sha256": "ec5994359dbc5c1904ed1d1cd2c9f1c5c04cbcd1ecde1ee3a1fb1898031a78ae",
+          "size": 145388334
+        },
+        {
+          "name": "RootVault-2.2.1-linux-aarch64.tar.gz",
+          "platform": "linux",
+          "arch": "aarch64",
+          "format": "tar-installer",
+          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-linux-aarch64.tar.gz",
+          "sha256": "60cfcddf276b4d008460b7cf9645c12d2d7a73beed7aa7d6d064a6339f547140",
+          "size": 146370858
+        },
+        {
+          "name": "RootVault-2.2.1-cyberdeck-linux-x86_64.tar.gz",
+          "platform": "linux",
+          "arch": "x86_64",
+          "format": "tar-installer",
+          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-cyberdeck-linux-x86_64.tar.gz",
+          "sha256": "86477fef79d3e1e840ce63e4a99e6dc11187697aa21c11895e43c2a9bd776536",
+          "size": 145392001
+        },
+        {
+          "name": "RootVault-2.2.1-cyberdeck-linux-aarch64.tar.gz",
+          "platform": "linux",
+          "arch": "aarch64",
+          "format": "tar-installer",
+          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-cyberdeck-linux-aarch64.tar.gz",
+          "sha256": "c0fe016d6523c06fdddcc7917647a21eafe11aba6f9082d1941f215f5d881a88",
+          "size": 146373864
+        },
+        {
+          "name": "RootVault-2.2.1-win-x64.msi",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "msi",
+          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-win-x64.msi",
+          "sha256": "5ac82a7932417169217846e781a039fc66e133517cf213b1c887a4de9dc5e530",
+          "size": 191184896
+        }
+      ],
+      "license": "7-day free trial, $14.99 lifetime license",
+      "summary": "Offline family tree vault, Ancestry duplicator and AI genealogy researcher.",
+      "store": {
+        "suite": true,
+        "kind": "archive"
+      },
+      "release_tag": "v2.2.1",
+      "release_url": "https://github.com/venuspcs/rootvault/releases/tag/v2.2.1",
+      "published_at": "2026-12-26T14:51:42Z",
+      "prerelease": false
+    },
+    {
+      "id": "cyberdeck-os",
+      "name": "Cyberdeck OS",
+      "type": "os",
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "version": "2.0.0",
+      "repo": "https://github.com/venuspcs/cyberdeck-os",
+      "homepage": "https://www.veteranprepper.org/p/cyberdeck-os.html",
+      "download_url": "https://github.com/venuspcs/cyberdeck-os/releases/download/v2.0.0/Cyberdeck-OS-2.0-WSL2-Setup.exe",
+      "install_method": "Download the ISO from the Cyberdeck OS page, or install the WSL2 edition on Windows",
+      "update_check": {
+        "method": "github-release",
+        "repo": "venuspcs/cyberdeck-os",
+        "latest_version": "2.0.0"
+      },
+      "sha256": "c873bc0508717b3a7fdc4c2c1e285ea576c09a741590403b77edf59d5655797e",
+      "artifacts": [
+        {
+          "name": "Cyberdeck-OS-2.0-wsl-amd64.wsl",
+          "platform": "windows",
+          "arch": "amd64",
+          "format": "wsl",
+          "url": "https://github.com/venuspcs/cyberdeck-os/releases/download/v2.0.0/Cyberdeck-OS-2.0-wsl-amd64.wsl",
+          "sha256": "128446d7f7931a8068986f1c4d201afb8ce1f2cf1f02db584328054bf291b4a8",
+          "size": 1473645641
+        },
+        {
+          "name": "Cyberdeck-OS-2.0-WSL2-Setup.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "url": "https://github.com/venuspcs/cyberdeck-os/releases/download/v2.0.0/Cyberdeck-OS-2.0-WSL2-Setup.exe",
+          "sha256": "c873bc0508717b3a7fdc4c2c1e285ea576c09a741590403b77edf59d5655797e",
+          "size": 176949
+        }
+      ],
+      "license": "Free (GPLv3)",
+      "summary": "Free, security-first Linux desktop built on Debian.",
+      "store": {
+        "suite": true,
+        "kind": "link"
+      },
+      "release_tag": "v2.0.0",
+      "release_url": "https://github.com/venuspcs/cyberdeck-os/releases/tag/v2.0.0",
+      "published_at": "2026-12-18T00:01:26Z",
+      "prerelease": false
+    },
+    {
+      "id": "the-neighborhood",
+      "name": "The Neighborhood for Android",
+      "type": "mobile",
+      "platforms": [
+        "android"
+      ],
+      "version": "0.8.6.2",
+      "repo": "https://github.com/venuspcs/the-neighborhood-android",
+      "homepage": "https://theneighborhood.site",
+      "download_url": "https://github.com/venuspcs/the-neighborhood-android/releases/download/v0.8.6.2/TheNeighborhood.apk",
+      "install_method": "Download TheNeighborhood.apk and open it to install",
+      "update_check": {
+        "method": "github-release",
+        "repo": "venuspcs/the-neighborhood-android",
+        "latest_version": "0.8.6.2"
+      },
+      "sha256": "cca3d0cea46a67b8c4d7b0db476502389b3e44eba504be8652a34fe4b2076c18",
+      "artifacts": [
+        {
+          "name": "TheNeighborhood.apk",
+          "platform": "android",
+          "arch": "any",
+          "format": "apk",
+          "url": "https://github.com/venuspcs/the-neighborhood-android/releases/download/v0.8.6.2/TheNeighborhood.apk",
+          "sha256": "cca3d0cea46a67b8c4d7b0db476502389b3e44eba504be8652a34fe4b2076c18",
+          "size": 769765
+        }
+      ],
+      "license": "Free",
+      "summary": "The Neighborhood for Android: free, local, ad-free chat.",
+      "store": {
+        "suite": true,
+        "kind": "apk",
+        "apk_package": "site.theneighborhood.app"
+      },
+      "release_tag": "v0.8.6.2",
+      "release_url": "https://github.com/venuspcs/the-neighborhood-android/releases/tag/v0.8.6.2",
+      "published_at": "2026-12-24T00:32:39Z",
+      "prerelease": false
+    },
+    {
+      "id": "the-neighborhood-web",
+      "name": "The Neighborhood web app",
+      "type": "mobile",
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "version": "0.9.3",
+      "repo": null,
+      "homepage": "https://theneighborhood.site",
+      "download_url": "https://theneighborhood.site",
+      "install_method": "Open https://theneighborhood.site in a browser, or install it as an app from the browser menu",
+      "update_check": {
+        "method": "http-json",
+        "url": "https://theneighborhood.site/api/health",
+        "key": "version",
+        "latest_version": "0.9.3"
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "The Neighborhood web app.",
+      "store": {
+        "suite": false,
+        "kind": "link"
+      }
+    },
+    {
+      "id": "social-media-signature",
+      "name": "Social Media Signature",
+      "type": "extension",
+      "platforms": [
+        "browser"
+      ],
+      "version": "1.4.4",
+      "repo": "https://github.com/venuspcs/social-media-signature",
+      "homepage": "https://www.veteranprepper.org/p/social-media-signature.html",
+      "download_url": "https://github.com/venuspcs/social-media-signature/releases/download/v1.4.4/social-signature-chromium-1.4.4.zip",
+      "install_method": "Unpack the zip and load it from the browser's extensions page (Developer mode, Load unpacked)",
+      "update_check": {
+        "method": "github-release",
+        "installed_version_from": "manifest.json version in the unpacked extension folder",
+        "repo": "venuspcs/social-media-signature",
+        "latest_version": "1.4.4"
+      },
+      "sha256": "eeac0c1c665895530a1a8bfc68db52a3a413c2bb936026a871e8f61ab2c9b83f",
+      "artifacts": [
+        {
+          "name": "social-signature-chromium-1.4.4.zip",
+          "platform": "browser",
+          "arch": "chromium",
+          "format": "zip",
+          "url": "https://github.com/venuspcs/social-media-signature/releases/download/v1.4.4/social-signature-chromium-1.4.4.zip",
+          "sha256": "eeac0c1c665895530a1a8bfc68db52a3a413c2bb936026a871e8f61ab2c9b83f",
+          "size": 72961
+        },
+        {
+          "name": "social-signature-firefox-1.4.4.zip",
+          "platform": "browser",
+          "arch": "firefox",
+          "format": "zip",
+          "url": "https://github.com/venuspcs/social-media-signature/releases/download/v1.4.4/social-signature-firefox-1.4.4.zip",
+          "sha256": "dd50e62b1f6d463565e499607dd8bee7ac4e4e95124838e25e7c3668dcc2ff64",
+          "size": 73199
+        }
+      ],
+      "license": "Free",
+      "summary": "Browser extension that adds your signature when you click Post or Reply.",
+      "store": {
+        "suite": true,
+        "kind": "extension"
+      },
+      "release_tag": "v1.4.4",
+      "release_url": "https://github.com/venuspcs/social-media-signature/releases/tag/v1.4.4",
+      "published_at": "2026-12-25T19:55:43Z",
+      "prerelease": false
+    },
+    {
+      "id": "x-analytics-returns",
+      "name": "X Analytics Returns (XAR)",
+      "type": "extension",
+      "platforms": [
+        "browser"
+      ],
+      "version": "0.6.3",
+      "repo": "https://github.com/venuspcs/x-analytics-returns",
+      "homepage": "https://www.veteranprepper.org/p/social-media-signature.html#x-analytics-returns",
+      "download_url": "https://github.com/venuspcs/x-analytics-returns/releases/download/v0.6.3/X-Analytics-Returns-0.6.3-Chromium.zip",
+      "install_method": "Unpack the zip and load it from the browser's extensions page, or install from the Chrome Web Store or Firefox Add-ons",
+      "update_check": {
+        "method": "github-release",
+        "installed_version_from": "manifest.json version in the unpacked extension folder",
+        "repo": "venuspcs/x-analytics-returns",
+        "latest_version": "0.6.3"
+      },
+      "sha256": "478a8ee7ac378f25c08d76000e257c73c2b7449ca7e7109d51d61d243cde39fc",
+      "artifacts": [
+        {
+          "name": "X-Analytics-Returns-0.6.3-Chromium.zip",
+          "platform": "browser",
+          "arch": "chromium",
+          "format": "zip",
+          "url": "https://github.com/venuspcs/x-analytics-returns/releases/download/v0.6.3/X-Analytics-Returns-0.6.3-Chromium.zip",
+          "sha256": "478a8ee7ac378f25c08d76000e257c73c2b7449ca7e7109d51d61d243cde39fc",
+          "size": 139814
+        },
+        {
+          "name": "X-Analytics-Returns-0.6.3-Firefox.zip",
+          "platform": "browser",
+          "arch": "firefox",
+          "format": "zip",
+          "url": "https://github.com/venuspcs/x-analytics-returns/releases/download/v0.6.3/X-Analytics-Returns-0.6.3-Firefox.zip",
+          "sha256": "73c068a2e3d0a4f904c902801b7920d1f2faf61f60dce858685565541ed71bab",
+          "size": 138355
+        }
+      ],
+      "license": "Free",
+      "summary": "Browser extension that brings creator-grade analytics back inside X.",
+      "store": {
+        "suite": true,
+        "kind": "extension"
+      },
+      "release_tag": "v0.6.3",
+      "release_url": "https://github.com/venuspcs/x-analytics-returns/releases/tag/v0.6.3",
+      "published_at": "2026-12-25T20:07:21Z",
+      "prerelease": false
+    },
+    {
+      "id": "bot-crisis-support-guide",
+      "name": "Crisis Support Guide",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/crisis-support-guide",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/yHpOpnKCYx6tHMzx3f532",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Veteran bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/yHpOpnKCYx6tHMzx3f532",
+        "status": 200,
+        "at": "2026-12-26T11:59:02-06:00"
+      }
+    },
+    {
+      "id": "bot-doomsday-library-updater",
+      "name": "Doomsday Library Updater",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/doomsday-library-updater",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/JKsT95KRynua4YyATH5s9",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Prepper and Homestead bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/JKsT95KRynua4YyATH5s9",
+        "status": 200,
+        "at": "2026-12-26T11:59:02-06:00"
+      }
+    },
+    {
+      "id": "bot-grok-bot-tuner",
+      "name": "Grok Bot Tuner",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/grok-bot-tuner",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/yy7QXqKDYurYyBeGqRJBR",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Social Media bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/yy7QXqKDYurYyBeGqRJBR",
+        "status": 200,
+        "at": "2026-12-26T11:59:03-06:00"
+      }
+    },
+    {
+      "id": "bot-ham-radio-study-buddy",
+      "name": "Ham Radio Study Buddy",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/ham-radio-study-buddy",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/bq4aupojzcobECOjLvE72",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Prepper and Homestead bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/bq4aupojzcobECOjLvE72",
+        "status": 200,
+        "at": "2026-12-26T11:59:03-06:00"
+      }
+    },
+    {
+      "id": "bot-homestead-helper",
+      "name": "Homestead Helper",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/homestead-helper",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/kLUNPo12JNsf-YBX5mvoC",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Prepper and Homestead bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/kLUNPo12JNsf-YBX5mvoC",
+        "status": 200,
+        "at": "2026-12-26T11:59:03-06:00"
+      }
+    },
+    {
+      "id": "bot-military-buddy-finder",
+      "name": "Military Buddy Finder",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/military-buddy-finder",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/cE9CMEzmEuYQ44R6BHe6I",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Veteran bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/cE9CMEzmEuYQ44R6BHe6I",
+        "status": 200,
+        "at": "2026-12-26T11:59:04-06:00"
+      }
+    },
+    {
+      "id": "bot-my-x-family",
+      "name": "My X Family",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/my-x-family",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/pTNOZAFpLvRSIuxxSmO7C",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Social Media bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/pTNOZAFpLvRSIuxxSmO7C",
+        "status": 200,
+        "at": "2026-12-26T11:59:04-06:00"
+      }
+    },
+    {
+      "id": "bot-news-aggregator",
+      "name": "News Aggregator",
+      "type": "bot",
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "version": "1.0.1",
+      "repo": "https://github.com/venuspcs/free-ai-bots",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://github.com/venuspcs/free-ai-bots/releases/download/news-aggregator-v1.0.1/NewsAggregator-1.0.0-x86_64.flatpak",
+      "install_method": "flatpak install --user the Linux Flatpak, or run the Windows setup exe",
+      "update_check": {
+        "method": "github-release",
+        "repo": "venuspcs/free-ai-bots",
+        "tag_prefix": "news-aggregator-v",
+        "latest_version": "1.0.1"
+      },
+      "sha256": "fbb9be2b7b0edb7f2bfc6955b148dcb5c20dad36e535325a860968dfcafcf0d7",
+      "artifacts": [
+        {
+          "name": "NewsAggregator-1.0.0-x86_64.flatpak",
+          "platform": "linux",
+          "arch": "x86_64",
+          "format": "flatpak-bundle",
+          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/news-aggregator-v1.0.1/NewsAggregator-1.0.0-x86_64.flatpak",
+          "sha256": "fbb9be2b7b0edb7f2bfc6955b148dcb5c20dad36e535325a860968dfcafcf0d7",
+          "size": 70477488
+        },
+        {
+          "name": "NewsAggregator-Setup-1.0.1-x64.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/news-aggregator-v1.0.1/NewsAggregator-Setup-1.0.1-x64.exe",
+          "sha256": "36c6f082b16704b5d7f4fd9bf5321bbf9e14af533dd80e963571a753cf8468dc",
+          "size": 77749150
+        },
+        {
+          "name": "NewsAggregator-Setup-1.0.1-arm64.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/news-aggregator-v1.0.1/NewsAggregator-Setup-1.0.1-arm64.exe",
+          "sha256": "c686205f74125b56cf703b6eb0ae20722f2d2fe4f6c9400bee93aed368359c9a",
+          "size": 26094881
+        }
+      ],
+      "license": "Free",
+      "summary": "Free, private, offline AI bot.",
+      "store": {
+        "suite": true,
+        "kind": "flatpak"
+      },
+      "release_tag": "news-aggregator-v1.0.1",
+      "release_url": "https://github.com/venuspcs/free-ai-bots/releases/tag/news-aggregator-v1.0.1",
+      "published_at": "2026-12-15T14:55:52Z",
+      "prerelease": false
+    },
+    {
+      "id": "bot-prep-checklist-bot",
+      "name": "Prep Checklist Bot",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/prep-checklist-bot",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/dH5CZQmbJz6h_XJH8trBT",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Prepper and Homestead bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/dH5CZQmbJz6h_XJH8trBT",
+        "status": 200,
+        "at": "2026-12-26T11:59:04-06:00"
+      }
+    },
+    {
+      "id": "bot-savings-finder",
+      "name": "Savings Finder",
+      "type": "bot",
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "version": "1.0.0",
+      "repo": "https://github.com/venuspcs/free-ai-bots",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://github.com/venuspcs/free-ai-bots/releases/download/savings-finder-v1.0.0/SavingsFinder-1.0.0-x86_64.flatpak",
+      "install_method": "flatpak install --user the Linux Flatpak, or run the Windows setup exe",
+      "update_check": {
+        "method": "github-release",
+        "repo": "venuspcs/free-ai-bots",
+        "tag_prefix": "savings-finder-v",
+        "latest_version": "1.0.0"
+      },
+      "sha256": "f99dccea977fd9bd6de8307a412b1c48ac8248d3a612494c1b65da26d648afab",
+      "artifacts": [
+        {
+          "name": "SavingsFinder-1.0.0-x86_64.flatpak",
+          "platform": "linux",
+          "arch": "x86_64",
+          "format": "flatpak-bundle",
+          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/savings-finder-v1.0.0/SavingsFinder-1.0.0-x86_64.flatpak",
+          "sha256": "f99dccea977fd9bd6de8307a412b1c48ac8248d3a612494c1b65da26d648afab",
+          "size": 70521888
+        },
+        {
+          "name": "SavingsFinder-Setup-1.0.0-x64.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/savings-finder-v1.0.0/SavingsFinder-Setup-1.0.0-x64.exe",
+          "sha256": "5a1b41f7e6f3b86aaaa42a370e2b4ccff5618b6c86f4f6a30d3e59212aeb05bb",
+          "size": 77586070
+        },
+        {
+          "name": "SavingsFinder-Setup-1.0.0-arm64.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/savings-finder-v1.0.0/SavingsFinder-Setup-1.0.0-arm64.exe",
+          "sha256": "40125495e3fded97357953dca7334f10db6438579a38901f05a9055dd4df06f9",
+          "size": 25873303
+        }
+      ],
+      "license": "Free",
+      "summary": "Free, private, offline AI bot.",
+      "store": {
+        "suite": true,
+        "kind": "flatpak"
+      },
+      "release_tag": "savings-finder-v1.0.0",
+      "release_url": "https://github.com/venuspcs/free-ai-bots/releases/tag/savings-finder-v1.0.0",
+      "published_at": "2026-12-15T14:56:35Z",
+      "prerelease": false
+    },
+    {
+      "id": "bot-va-benefits-finder",
+      "name": "VA Benefits Finder",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/va-benefits-finder",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/Vg9xr7DaUm4Ugs7BvmmAV",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Veteran bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/Vg9xr7DaUm4Ugs7BvmmAV",
+        "status": 200,
+        "at": "2026-12-26T11:59:05-06:00"
+      }
+    },
+    {
+      "id": "bot-va-claims-helper",
+      "name": "VA Claims Helper",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/va-claims-helper",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/E-QnTP06ULAY9iZzBJXYE",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Veteran bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/E-QnTP06ULAY9iZzBJXYE",
+        "status": 200,
+        "at": "2026-12-26T11:59:05-06:00"
+      }
+    },
+    {
+      "id": "bot-vet-resource-locator",
+      "name": "Vet Resource Locator",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/vet-resource-locator",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/Xa3YvFBzmCfo9EaiBms5L",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Veteran bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/Xa3YvFBzmCfo9EaiBms5L",
+        "status": 200,
+        "at": "2026-12-26T11:59:06-06:00"
+      }
+    },
+    {
+      "id": "bot-vintage-cookbooks",
+      "name": "Vintage Cookbooks",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/vintage-cookbooks",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/fdMyvb4eBJvQeFMeiq4Uu",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Prepper and Homestead bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/fdMyvb4eBJvQeFMeiq4Uu",
+        "status": 200,
+        "at": "2026-12-26T11:59:07-06:00"
+      }
+    },
+    {
+      "id": "bot-x-engagement-helper",
+      "name": "X Engagement Helper",
+      "type": "bot",
+      "platforms": [
+        "web"
+      ],
+      "version": null,
+      "repo": "https://grok-bot.directory/bots/x-engagement-helper",
+      "homepage": "https://www.veteranprepper.org/p/bots.html",
+      "download_url": "https://x.ai/bot/rg_wKvCztPlktXIWnp_pJ",
+      "install_method": "Choose Add in Grok Bot on the Bots page",
+      "update_check": {
+        "method": "hosted",
+        "note": "Shareable Grok bot: it runs on Grok Bot and updates there, with no version number published",
+        "latest_version": null
+      },
+      "sha256": null,
+      "artifacts": [],
+      "license": "Free",
+      "summary": "Free shareable Grok bot (Social Media bots).",
+      "store": {
+        "suite": true,
+        "kind": "bot"
+      },
+      "link_checked": {
+        "url": "https://x.ai/bot/rg_wKvCztPlktXIWnp_pJ",
+        "status": 200,
+        "at": "2026-12-26T11:59:07-06:00"
+      }
+    }
+  ]
+}

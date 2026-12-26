@@ -1,0 +1,494 @@
+{
+ "schema": "wcas-winget-catalog/1",
+ "source": "winget",
+ "categories": [
+  {
+   "id": "productivity",
+   "label": "Productivity",
+   "icon": "📝"
+  },
+  {
+   "id": "media",
+   "label": "Media",
+   "icon": "🎬"
+  },
+  {
+   "id": "utilities",
+   "label": "Utilities",
+   "icon": "🧰"
+  },
+  {
+   "id": "development",
+   "label": "Development",
+   "icon": "💻"
+  },
+  {
+   "id": "security",
+   "label": "Security",
+   "icon": "🛡️"
+  },
+  {
+   "id": "communication",
+   "label": "Communication",
+   "icon": "💬"
+  },
+  {
+   "id": "games",
+   "label": "Games",
+   "icon": "🎮"
+  },
+  {
+   "id": "graphics",
+   "label": "Graphics",
+   "icon": "🎨"
+  },
+  {
+   "id": "education",
+   "label": "Education",
+   "icon": "🎓"
+  }
+ ],
+ "packages": [
+  {
+   "id": "TheDocumentFoundation.LibreOffice",
+   "name": "LibreOffice",
+   "publisher": "The Document Foundation",
+   "category": "productivity",
+   "summary": "Free office suite with Writer, Calc, Impress and Draw.",
+   "icon": "📝",
+   "color": "#1d6b3a"
+  },
+  {
+   "id": "ONLYOFFICE.DesktopEditors",
+   "name": "ONLYOFFICE Desktop Editors",
+   "publisher": "Ascensio System SIA",
+   "category": "productivity",
+   "summary": "Office editors for documents, spreadsheets and presentations.",
+   "icon": "📄",
+   "color": "#b45309"
+  },
+  {
+   "id": "Obsidian.Obsidian",
+   "name": "Obsidian",
+   "publisher": "Obsidian",
+   "category": "productivity",
+   "summary": "Markdown notes and knowledge base that stays in local files.",
+   "icon": "💎",
+   "color": "#5b4bd6"
+  },
+  {
+   "id": "Notion.Notion",
+   "name": "Notion",
+   "publisher": "Notion Labs",
+   "category": "productivity",
+   "summary": "Notes, docs and project workspace in one app.",
+   "icon": "🗒️",
+   "color": "#374151"
+  },
+  {
+   "id": "Adobe.Acrobat.Reader.64-bit",
+   "name": "Adobe Acrobat Reader",
+   "publisher": "Adobe Inc.",
+   "category": "productivity",
+   "summary": "Reads, prints and signs PDF files.",
+   "icon": "📕",
+   "color": "#b42318"
+  },
+  {
+   "id": "Microsoft.PowerToys",
+   "name": "Microsoft PowerToys",
+   "publisher": "Microsoft Corporation",
+   "category": "productivity",
+   "summary": "Utilities that tune and streamline Windows for power users.",
+   "icon": "🧰",
+   "color": "#0f5fc2"
+  },
+  {
+   "id": "VideoLAN.VLC",
+   "name": "VLC media player",
+   "publisher": "VideoLAN",
+   "category": "media",
+   "summary": "Plays almost every audio and video format.",
+   "icon": "🔶",
+   "color": "#d97706"
+  },
+  {
+   "id": "OBSProject.OBSStudio",
+   "name": "OBS Studio",
+   "publisher": "OBS Project",
+   "category": "media",
+   "summary": "Records and streams video from your screen and cameras.",
+   "icon": "🎥",
+   "color": "#374151"
+  },
+  {
+   "id": "Audacity.Audacity",
+   "name": "Audacity",
+   "publisher": "Audacity Team",
+   "category": "media",
+   "summary": "Records and edits audio with multi-track tools.",
+   "icon": "🎧",
+   "color": "#0f5fc2"
+  },
+  {
+   "id": "Spotify.Spotify",
+   "name": "Spotify",
+   "publisher": "Spotify AB",
+   "category": "media",
+   "summary": "Streams music and podcasts.",
+   "icon": "🎵",
+   "color": "#1d6b3a"
+  },
+  {
+   "id": "clsid2.mpc-hc",
+   "name": "MPC-HC",
+   "publisher": "clsid2",
+   "category": "media",
+   "summary": "Light media player for video and audio files.",
+   "icon": "▶️",
+   "color": "#3b4a6b"
+  },
+  {
+   "id": "HandBrake.HandBrake",
+   "name": "HandBrake",
+   "publisher": "HandBrake Team",
+   "category": "media",
+   "summary": "Converts video between formats and sizes.",
+   "icon": "🍹",
+   "color": "#8a4b08"
+  },
+  {
+   "id": "7zip.7zip",
+   "name": "7-Zip",
+   "publisher": "Igor Pavlov",
+   "category": "utilities",
+   "summary": "File archiver with a high compression ratio.",
+   "icon": "🗜️",
+   "color": "#3b5bdb"
+  },
+  {
+   "id": "voidtools.Everything",
+   "name": "Everything",
+   "publisher": "voidtools",
+   "category": "utilities",
+   "summary": "Finds files and folders by name instantly.",
+   "icon": "🔎",
+   "color": "#d97706"
+  },
+  {
+   "id": "WinDirStat.WinDirStat",
+   "name": "WinDirStat",
+   "publisher": "WinDirStat Team",
+   "category": "utilities",
+   "summary": "Shows which files and folders use your disk space.",
+   "icon": "📊",
+   "color": "#2f6f4f"
+  },
+  {
+   "id": "Notepad++.Notepad++",
+   "name": "Notepad++",
+   "publisher": "Notepad++ Team",
+   "category": "utilities",
+   "summary": "Fast text and source code editor.",
+   "icon": "🗒️",
+   "color": "#2f6b3a"
+  },
+  {
+   "id": "Rufus.Rufus",
+   "name": "Rufus",
+   "publisher": "Pete Batard",
+   "category": "utilities",
+   "summary": "Creates bootable USB drives from ISO images.",
+   "icon": "💾",
+   "color": "#b42318"
+  },
+  {
+   "id": "Microsoft.Sysinternals.ProcessExplorer",
+   "name": "Process Explorer",
+   "publisher": "Microsoft Corporation",
+   "category": "utilities",
+   "summary": "Shows which processes and handles run on your PC.",
+   "icon": "🔬",
+   "color": "#3a2d7d"
+  },
+  {
+   "id": "Microsoft.VisualStudioCode",
+   "name": "Visual Studio Code",
+   "publisher": "Microsoft Corporation",
+   "category": "development",
+   "summary": "Code editor with extensions for many languages.",
+   "icon": "💙",
+   "color": "#0f5fc2"
+  },
+  {
+   "id": "Git.Git",
+   "name": "Git",
+   "publisher": "The Git Development Community",
+   "category": "development",
+   "summary": "Distributed version control for source code.",
+   "icon": "🌿",
+   "color": "#b45309"
+  },
+  {
+   "id": "Python.Python.3.13",
+   "name": "Python 3.13",
+   "publisher": "Python Software Foundation",
+   "category": "development",
+   "summary": "Programming language and standard library.",
+   "icon": "🐍",
+   "color": "#3b5bdb"
+  },
+  {
+   "id": "OpenJS.NodeJS.LTS",
+   "name": "Node.js LTS",
+   "publisher": "OpenJS Foundation",
+   "category": "development",
+   "summary": "JavaScript runtime for servers and tools.",
+   "icon": "🟩",
+   "color": "#1d6b3a"
+  },
+  {
+   "id": "GitHub.GitHubDesktop",
+   "name": "GitHub Desktop",
+   "publisher": "GitHub, Inc.",
+   "category": "development",
+   "summary": "Desktop app for Git and GitHub repositories.",
+   "icon": "🐙",
+   "color": "#3a2d7d"
+  },
+  {
+   "id": "GoLang.Go",
+   "name": "Go",
+   "publisher": "Google LLC",
+   "category": "development",
+   "summary": "Programming language and toolchain from Google.",
+   "icon": "🐹",
+   "color": "#0f6e6b"
+  },
+  {
+   "id": "Bitwarden.Bitwarden",
+   "name": "Bitwarden",
+   "publisher": "Bitwarden Inc.",
+   "category": "security",
+   "summary": "Password manager that syncs across your devices.",
+   "icon": "🔐",
+   "color": "#0f5fc2"
+  },
+  {
+   "id": "KeePassXCTeam.KeePassXC",
+   "name": "KeePassXC",
+   "publisher": "KeePassXC Team",
+   "category": "security",
+   "summary": "Offline password manager that keeps its database on your PC.",
+   "icon": "🔑",
+   "color": "#2f6b3a"
+  },
+  {
+   "id": "Malwarebytes.Malwarebytes",
+   "name": "Malwarebytes",
+   "publisher": "Malwarebytes",
+   "category": "security",
+   "summary": "Scans for malware, adware and unwanted programs.",
+   "icon": "🛡️",
+   "color": "#0f6e6b"
+  },
+  {
+   "id": "Proton.ProtonVPN",
+   "name": "Proton VPN",
+   "publisher": "Proton AG",
+   "category": "security",
+   "summary": "VPN client from the makers of Proton Mail.",
+   "icon": "🌐",
+   "color": "#5b4bd6"
+  },
+  {
+   "id": "IDRIX.VeraCrypt",
+   "name": "VeraCrypt",
+   "publisher": "IDRIX",
+   "category": "security",
+   "summary": "Encrypts disks, partitions and file containers.",
+   "icon": "🔒",
+   "color": "#3b4a6b"
+  },
+  {
+   "id": "Mozilla.Firefox",
+   "name": "Firefox",
+   "publisher": "Mozilla",
+   "category": "communication",
+   "summary": "Web browser focused on privacy.",
+   "icon": "🦊",
+   "color": "#d97706"
+  },
+  {
+   "id": "Google.Chrome",
+   "name": "Google Chrome",
+   "publisher": "Google LLC",
+   "category": "communication",
+   "summary": "Fast web browser from Google.",
+   "icon": "🌐",
+   "color": "#3b5bdb"
+  },
+  {
+   "id": "Mozilla.Thunderbird",
+   "name": "Thunderbird",
+   "publisher": "Mozilla",
+   "category": "communication",
+   "summary": "Email, calendar and chat client.",
+   "icon": "📧",
+   "color": "#0f5fc2"
+  },
+  {
+   "id": "Discord.Discord",
+   "name": "Discord",
+   "publisher": "Discord Inc.",
+   "category": "communication",
+   "summary": "Voice, video and text chat for communities.",
+   "icon": "💬",
+   "color": "#5b4bd6"
+  },
+  {
+   "id": "Telegram.TelegramDesktop",
+   "name": "Telegram Desktop",
+   "publisher": "Telegram FZ-LLC",
+   "category": "communication",
+   "summary": "Fast messaging app for desktop.",
+   "icon": "✈️",
+   "color": "#0f6e6b"
+  },
+  {
+   "id": "Zoom.Zoom",
+   "name": "Zoom Workplace",
+   "publisher": "Zoom Video Communications",
+   "category": "communication",
+   "summary": "Video meetings, chat and phone.",
+   "icon": "📹",
+   "color": "#3b5bdb"
+  },
+  {
+   "id": "Valve.Steam",
+   "name": "Steam",
+   "publisher": "Valve Corporation",
+   "category": "games",
+   "summary": "Game store and library with friends and cloud saves.",
+   "icon": "🎮",
+   "color": "#3b4a6b"
+  },
+  {
+   "id": "EpicGames.EpicGamesLauncher",
+   "name": "Epic Games Launcher",
+   "publisher": "Epic Games",
+   "category": "games",
+   "summary": "Game store and launcher from Epic Games.",
+   "icon": "🕹️",
+   "color": "#374151"
+  },
+  {
+   "id": "GOG.Galaxy",
+   "name": "GOG GALAXY",
+   "publisher": "GOG.com",
+   "category": "games",
+   "summary": "Game library that brings your stores together.",
+   "icon": "🌌",
+   "color": "#5b4bd6"
+  },
+  {
+   "id": "Mojang.MinecraftLauncher",
+   "name": "Minecraft Launcher",
+   "publisher": "Mojang Studios",
+   "category": "games",
+   "summary": "Launcher for Minecraft: Java Edition.",
+   "icon": "⛏️",
+   "color": "#2f6f4f"
+  },
+  {
+   "id": "GIMP.GIMP",
+   "name": "GIMP",
+   "publisher": "GIMP Team",
+   "category": "graphics",
+   "summary": "Image editor for photos and artwork.",
+   "icon": "🎨",
+   "color": "#374151"
+  },
+  {
+   "id": "Inkscape.Inkscape",
+   "name": "Inkscape",
+   "publisher": "Inkscape Project",
+   "category": "graphics",
+   "summary": "Vector graphics editor for SVG drawings.",
+   "icon": "✒️",
+   "color": "#3b5bdb"
+  },
+  {
+   "id": "BlenderFoundation.Blender",
+   "name": "Blender",
+   "publisher": "Blender Foundation",
+   "category": "graphics",
+   "summary": "3D modeling, animation and rendering suite.",
+   "icon": "🧊",
+   "color": "#d97706"
+  },
+  {
+   "id": "KDE.Krita",
+   "name": "Krita",
+   "publisher": "Krita Foundation",
+   "category": "graphics",
+   "summary": "Painting app made for illustrators and concept artists.",
+   "icon": "🖌️",
+   "color": "#5b4bd6"
+  },
+  {
+   "id": "dotPDN.PaintDotNet",
+   "name": "paint.net",
+   "publisher": "dotPDN LLC",
+   "category": "graphics",
+   "summary": "Image and photo editor for Windows.",
+   "icon": "🖼️",
+   "color": "#0f6e6b"
+  },
+  {
+   "id": "Anki.Anki",
+   "name": "Anki",
+   "publisher": "Ankitects Pty Ltd",
+   "category": "education",
+   "summary": "Flashcards that use spaced repetition.",
+   "icon": "🧠",
+   "color": "#0f5fc2"
+  },
+  {
+   "id": "Kiwix.KiwixJS.Electron",
+   "name": "Kiwix",
+   "publisher": "Kiwix",
+   "category": "education",
+   "summary": "Reads offline copies of Wikipedia and other wikis.",
+   "icon": "📚",
+   "color": "#2f6b3a"
+  },
+  {
+   "id": "Stellarium.Stellarium",
+   "name": "Stellarium",
+   "publisher": "Stellarium team",
+   "category": "education",
+   "summary": "Planetarium that shows the night sky in real time.",
+   "icon": "🔭",
+   "color": "#3a2d7d"
+  },
+  {
+   "id": "GeoGebra.Classic",
+   "name": "GeoGebra Classic",
+   "publisher": "GeoGebra",
+   "category": "education",
+   "summary": "Interactive math for geometry, algebra and calculus.",
+   "icon": "📐",
+   "color": "#5b4bd6"
+  },
+  {
+   "id": "Scratch.Scratch",
+   "name": "Scratch 3",
+   "publisher": "Scratch Foundation",
+   "category": "education",
+   "summary": "Learn to code by snapping blocks together.",
+   "icon": "🐱",
+   "color": "#d97706"
+  }
+ ]
+}

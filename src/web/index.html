@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="wcas-token" content="__WCAS_TOKEN__">
+<title>Cyberdeck App Store for Windows</title>
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/app.css">
+<script src="/static/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="app">
+  <aside class="sidebar" aria-label="Store navigation">
+    <div class="brand">
+      <img src="/static/icon.svg" alt="">
+      <div><div class="brand-name">Cyberdeck App Store</div><div class="brand-sub" id="brand-version">for Windows</div></div>
+    </div>
+    <nav class="nav" id="nav-main" aria-label="Sections"></nav>
+    <nav class="nav" id="nav-cats" aria-label="Categories"></nav>
+    <div class="sidebar-foot">
+      <button type="button" class="switch-card" id="switch-card">
+        <span class="switch-ico" aria-hidden="true">💿</span>
+        <span class="switch-text"><span class="switch-sub">Switch to</span><span class="switch-title">Cyberdeck OS</span><span class="switch-sub">Free Linux desktop based on Debian</span></span>
+      </button>
+      <div class="theme-row">
+        <label for="theme-select">Theme</label>
+        <select id="theme-select" aria-label="Theme">
+          <option value="system">Follow system</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </div>
+      <div class="env-chip" id="env-chip"></div>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="search">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <input id="search" type="search" placeholder="Search apps" aria-label="Search apps" autocomplete="off">
+      </div>
+      <span class="mode-chip hidden" id="mode-chip"></span>
+    </header>
+    <main class="content" id="content" tabindex="-1"></main>
+    <section class="jobs hidden" id="jobs" aria-label="Install progress" aria-live="polite"></section>
+  </div>
+  <footer class="whybar"><button class="whyfree" id="whyfree" type="button" title="See why Cyberdeck App Store is free">Why it's free</button></footer>
+</div>
+<div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
