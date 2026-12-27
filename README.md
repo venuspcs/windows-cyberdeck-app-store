@@ -1,5 +1,7 @@
 # Cyberdeck App Store for Windows 1.0.0
 
+> **[💖 Help me keep this free - Sponsor Now →](https://github.com/sponsors/venuspcs)**
+
 Cyberdeck App Store for Windows brings the Cyberdeck apps from VeteranPrepper and winget packages for Windows into one place.
 
 Richard Colbert, a disabled Navy vet, makes Cyberdeck App Store and Cyberdeck OS, a free Linux desktop based on Debian.
