@@ -1,6 +1,6 @@
 {
   "schema": "unified-release-catalog/1",
-  "generated_at": "2026-12-26T11:59:12-06:00",
+  "generated_at": "2026-12-27T11:56:32-06:00",
   "publisher": "VeteranPrepper",
   "why_its_free": "https://www.veteranprepper.org/p/why-its-free.html",
   "signature": {
@@ -575,26 +575,26 @@
       "platforms": [
         "android"
       ],
-      "version": "0.8.6.2",
+      "version": "1.0.0",
       "repo": "https://github.com/venuspcs/the-neighborhood-android",
       "homepage": "https://theneighborhood.site",
-      "download_url": "https://github.com/venuspcs/the-neighborhood-android/releases/download/v0.8.6.2/TheNeighborhood.apk",
+      "download_url": "https://github.com/venuspcs/the-neighborhood-android/releases/download/v1.0.0/TheNeighborhood.apk",
       "install_method": "Download TheNeighborhood.apk and open it to install",
       "update_check": {
         "method": "github-release",
         "repo": "venuspcs/the-neighborhood-android",
-        "latest_version": "0.8.6.2"
+        "latest_version": "1.0.0"
       },
-      "sha256": "cca3d0cea46a67b8c4d7b0db476502389b3e44eba504be8652a34fe4b2076c18",
+      "sha256": "02e544ee0962d310673426e77ebabb4d74f5c8beb0abc82c81c7b45f16aae77c",
       "artifacts": [
         {
           "name": "TheNeighborhood.apk",
           "platform": "android",
           "arch": "any",
           "format": "apk",
-          "url": "https://github.com/venuspcs/the-neighborhood-android/releases/download/v0.8.6.2/TheNeighborhood.apk",
-          "sha256": "cca3d0cea46a67b8c4d7b0db476502389b3e44eba504be8652a34fe4b2076c18",
-          "size": 769765
+          "url": "https://github.com/venuspcs/the-neighborhood-android/releases/download/v1.0.0/TheNeighborhood.apk",
+          "sha256": "02e544ee0962d310673426e77ebabb4d74f5c8beb0abc82c81c7b45f16aae77c",
+          "size": 823013
         }
       ],
       "license": "Free",
@@ -604,9 +604,9 @@
         "kind": "apk",
         "apk_package": "site.theneighborhood.app"
       },
-      "release_tag": "v0.8.6.2",
-      "release_url": "https://github.com/venuspcs/the-neighborhood-android/releases/tag/v0.8.6.2",
-      "published_at": "2026-12-24T00:32:39Z",
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/venuspcs/the-neighborhood-android/releases/tag/v1.0.0",
+      "published_at": "2026-12-27T17:46:02Z",
       "prerelease": false
     },
     {
@@ -617,7 +617,7 @@
         "web",
         "android"
       ],
-      "version": "0.9.3",
+      "version": "1.0.0",
       "repo": null,
       "homepage": "https://theneighborhood.site",
       "download_url": "https://theneighborhood.site",
@@ -626,7 +626,7 @@
         "method": "http-json",
         "url": "https://theneighborhood.site/api/health",
         "key": "version",
-        "latest_version": "0.9.3"
+        "latest_version": "1.0.0"
       },
       "sha256": null,
       "artifacts": [],
@@ -765,7 +765,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/yHpOpnKCYx6tHMzx3f532",
         "status": 200,
-        "at": "2026-12-26T11:59:02-06:00"
+        "at": "2026-12-27T11:56:23-06:00"
       }
     },
     {
@@ -796,7 +796,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/JKsT95KRynua4YyATH5s9",
         "status": 200,
-        "at": "2026-12-26T11:59:02-06:00"
+        "at": "2026-12-27T11:56:23-06:00"
       }
     },
     {
@@ -827,7 +827,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/yy7QXqKDYurYyBeGqRJBR",
         "status": 200,
-        "at": "2026-12-26T11:59:03-06:00"
+        "at": "2026-12-27T11:56:24-06:00"
       }
     },
     {
@@ -858,7 +858,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/bq4aupojzcobECOjLvE72",
         "status": 200,
-        "at": "2026-12-26T11:59:03-06:00"
+        "at": "2026-12-27T11:56:24-06:00"
       }
     },
     {
@@ -889,7 +889,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/kLUNPo12JNsf-YBX5mvoC",
         "status": 200,
-        "at": "2026-12-26T11:59:03-06:00"
+        "at": "2026-12-27T11:56:24-06:00"
       }
     },
     {
@@ -920,7 +920,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/cE9CMEzmEuYQ44R6BHe6I",
         "status": 200,
-        "at": "2026-12-26T11:59:04-06:00"
+        "at": "2026-12-27T11:56:24-06:00"
       }
     },
     {
@@ -951,7 +951,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/pTNOZAFpLvRSIuxxSmO7C",
         "status": 200,
-        "at": "2026-12-26T11:59:04-06:00"
+        "at": "2026-12-27T11:56:25-06:00"
       }
     },
     {
@@ -1042,7 +1042,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/dH5CZQmbJz6h_XJH8trBT",
         "status": 200,
-        "at": "2026-12-26T11:59:04-06:00"
+        "at": "2026-12-27T11:56:25-06:00"
       }
     },
     {
@@ -1133,7 +1133,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/Vg9xr7DaUm4Ugs7BvmmAV",
         "status": 200,
-        "at": "2026-12-26T11:59:05-06:00"
+        "at": "2026-12-27T11:56:26-06:00"
       }
     },
     {
@@ -1164,7 +1164,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/E-QnTP06ULAY9iZzBJXYE",
         "status": 200,
-        "at": "2026-12-26T11:59:05-06:00"
+        "at": "2026-12-27T11:56:26-06:00"
       }
     },
     {
@@ -1195,7 +1195,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/Xa3YvFBzmCfo9EaiBms5L",
         "status": 200,
-        "at": "2026-12-26T11:59:06-06:00"
+        "at": "2026-12-27T11:56:27-06:00"
       }
     },
     {
@@ -1226,7 +1226,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/fdMyvb4eBJvQeFMeiq4Uu",
         "status": 200,
-        "at": "2026-12-26T11:59:07-06:00"
+        "at": "2026-12-27T11:56:27-06:00"
       }
     },
     {
@@ -1257,7 +1257,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/rg_wKvCztPlktXIWnp_pJ",
         "status": 200,
-        "at": "2026-12-26T11:59:07-06:00"
+        "at": "2026-12-27T11:56:27-06:00"
       }
     }
   ]
