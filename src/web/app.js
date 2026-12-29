@@ -39,8 +39,13 @@
     document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
     document.documentElement.setAttribute("data-theme-pref", pref);
     try { localStorage.setItem("wcas-theme", pref); } catch (e) {}
-    var sel = document.getElementById("theme-select");
-    if (sel) sel.value = pref;
+    var btn = document.getElementById("theme-toggle");
+    if (btn) {
+      var lbl = dark ? "Light Mode" : "Dark Mode";
+      btn.textContent = lbl;
+      btn.setAttribute("aria-label", "Switch to " + lbl);
+      btn.title = "Switch to " + lbl;
+    }
   }
   window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () {
     if ((document.documentElement.getAttribute("data-theme-pref") || "system") === "system") applyTheme("system");
@@ -549,9 +554,10 @@
     });
   }
 
-  document.getElementById("theme-select").addEventListener("change", function (e) {
-    applyTheme(e.target.value);
-    api("/api/settings", { method: "POST", body: { theme: e.target.value } }).catch(function () {});
+  document.getElementById("theme-toggle").addEventListener("click", function () {
+    var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    applyTheme(next);
+    api("/api/settings", { method: "POST", body: { theme: next } }).catch(function () {});
   });
   document.getElementById("whyfree").addEventListener("click", function () { openLink(WHY); });
   document.getElementById("switch-card").addEventListener("click", function () { go("cyberdeck-os"); });
