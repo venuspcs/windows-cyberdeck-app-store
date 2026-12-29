@@ -1,4 +1,4 @@
-# Cyberdeck App Store for Windows 1.0.0
+# Cyberdeck App Store for Windows 1.1.0
 
 > **[💖 Help me keep this free - Sponsor Now →](https://github.com/sponsors/venuspcs)**
 
@@ -22,7 +22,7 @@ Richard Colbert, a disabled Navy vet, makes Cyberdeck App Store and Cyberdeck OS
 
 ## Screenshots
 
-These screenshots show Cyberdeck App Store for Windows 1.0.0 running on Windows.
+These screenshots show Cyberdeck App Store for Windows 1.1.0 running on Windows.
 
 **Browse, light mode.** The Switch to Cyberdeck OS banner sits above the Cyberdeck apps.
 
@@ -52,14 +52,14 @@ These screenshots show Cyberdeck App Store for Windows 1.0.0 running on Windows.
 
 ### Portable (no installer)
 
-1. Download `windows-cyberdeck-app-store-1.0.0-portable-x64.zip` (or `-arm64.zip` for Windows on ARM).
+1. Download `windows-cyberdeck-app-store-1.1.0-portable-x64.zip` (or `-arm64.zip` for Windows on ARM).
 2. Unzip it to a folder, for example `%LOCALAPPDATA%\Programs\Cyberdeck App Store for Windows`.
 3. Open `CyberdeckAppStoreWindows.exe`.
 
 ### MSI (per user, no admin password)
 
-1. Download `windows-cyberdeck-app-store-1.0.0-x64.msi`.
-2. Double-click it, or run `msiexec /i windows-cyberdeck-app-store-1.0.0-x64.msi`.
+1. Download `windows-cyberdeck-app-store-1.1.0-x64.msi`.
+2. Double-click it, or run `msiexec /i windows-cyberdeck-app-store-1.1.0-x64.msi`.
 3. It installs to `%LOCALAPPDATA%\Programs\Cyberdeck App Store for Windows` and adds a Start menu shortcut.
 
 The builds are not code-signed yet, so Windows SmartScreen may ask before the first start.
@@ -75,7 +75,7 @@ Settings, the install list and downloads live in `%LOCALAPPDATA%\CyberdeckAppSto
 ## Verify your download
 
 ```powershell
-Get-FileHash .\windows-cyberdeck-app-store-1.0.0-portable-x64.zip -Algorithm SHA256
+Get-FileHash .\windows-cyberdeck-app-store-1.1.0-portable-x64.zip -Algorithm SHA256
 ```
 
 Compare the result with `SHA256SUMS`.
@@ -104,3 +104,9 @@ GPL-3.0-or-later. See [LICENSE](LICENSE).
 ## Why it's free
 
 Cyberdeck App Store is free for everyone. Read why here: [Why It's Free!](https://www.veteranprepper.org/p/why-its-free.html)
+
+## Screenshots (Design Playbook v1.1.0)
+
+| Light Mode | Dark Mode |
+| --- | --- |
+| ![Windows Cyberdeck App Store Light](docs/screenshots/design-playbook-gate/main-light-1280.png) | ![Windows Cyberdeck App Store Dark](docs/screenshots/design-playbook-gate/main-dark-1280.png) |

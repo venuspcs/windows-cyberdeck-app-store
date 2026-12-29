@@ -1,6 +1,6 @@
 {
   "schema": "unified-release-catalog/1",
-  "generated_at": "2026-12-27T11:56:32-06:00",
+  "generated_at": "2026-12-29T03:35:18-06:00",
   "publisher": "VeteranPrepper",
   "why_its_free": "https://www.veteranprepper.org/p/why-its-free.html",
   "signature": {
@@ -86,35 +86,35 @@
       "platforms": [
         "linux"
       ],
-      "version": "1.0.2",
+      "version": "1.1.0",
       "repo": "https://github.com/venuspcs/cyberdeck-app-store",
       "homepage": "https://www.veteranprepper.org/p/cyberdeck-os.html",
-      "download_url": "https://github.com/venuspcs/cyberdeck-app-store/releases/download/v1.0.2/cyberdeck-app-store_1.0.2_all.deb",
-      "install_method": "sudo apt install ./cyberdeck-app-store_1.0.2_all.deb",
+      "download_url": "https://github.com/venuspcs/cyberdeck-app-store/releases/download/v1.1.0/cyberdeck-app-store_1.1.0_all.deb",
+      "install_method": "sudo apt install ./cyberdeck-app-store_1.1.0_all.deb",
       "update_check": {
         "method": "github-release",
         "repo": "venuspcs/cyberdeck-app-store",
-        "latest_version": "1.0.2"
+        "latest_version": "1.1.0"
       },
-      "sha256": "9ad4950af4dc1c86c31924bb10009ad4819f655002cd26ce8fc4e5668bd38da8",
+      "sha256": "4c08171af723ca1a6ab2bb4f9d564e905d14717767336f73ce1131e491baa302",
       "artifacts": [
         {
-          "name": "cyberdeck-app-store_1.0.2_all.deb",
+          "name": "cyberdeck-app-store_1.1.0_all.deb",
           "platform": "linux",
           "arch": "all",
           "format": "deb",
-          "url": "https://github.com/venuspcs/cyberdeck-app-store/releases/download/v1.0.2/cyberdeck-app-store_1.0.2_all.deb",
-          "sha256": "9ad4950af4dc1c86c31924bb10009ad4819f655002cd26ce8fc4e5668bd38da8",
-          "size": 109548
+          "url": "https://github.com/venuspcs/cyberdeck-app-store/releases/download/v1.1.0/cyberdeck-app-store_1.1.0_all.deb",
+          "sha256": "4c08171af723ca1a6ab2bb4f9d564e905d14717767336f73ce1131e491baa302",
+          "size": 64164
         },
         {
-          "name": "cyberdeck-app-store-1.0.2-user.tar.gz",
+          "name": "cyberdeck-app-store-1.1.0-user.tar.gz",
           "platform": "linux",
           "arch": "all",
           "format": "tar-installer",
-          "url": "https://github.com/venuspcs/cyberdeck-app-store/releases/download/v1.0.2/cyberdeck-app-store-1.0.2-user.tar.gz",
-          "sha256": "f3f9e55b47907b02ff422759eff7e88b0988bedca21c479586c3523042351372",
-          "size": 118971
+          "url": "https://github.com/venuspcs/cyberdeck-app-store/releases/download/v1.1.0/cyberdeck-app-store-1.1.0-user.tar.gz",
+          "sha256": "c4d7408f45389e5ae3e2ed0dff8deebb3cff80a46117aa01d8b55db7d41cb189",
+          "size": 131929
         }
       ],
       "license": "Free",
@@ -123,9 +123,9 @@
         "suite": true,
         "kind": "deb"
       },
-      "release_tag": "v1.0.2",
-      "release_url": "https://github.com/venuspcs/cyberdeck-app-store/releases/tag/v1.0.2",
-      "published_at": "2026-12-26T17:57:25Z",
+      "release_tag": "v1.1.0",
+      "release_url": "https://github.com/venuspcs/cyberdeck-app-store/releases/tag/v1.1.0",
+      "published_at": "2026-12-29T09:33:52Z",
       "prerelease": false
     },
     {
@@ -135,44 +135,44 @@
       "platforms": [
         "linux"
       ],
-      "version": "1.0.0",
+      "version": "1.1.0",
       "repo": "https://github.com/venuspcs/cybernas",
       "homepage": "https://www.veteranprepper.org/p/cybernas-free-home-server-and-nas-for.html",
-      "download_url": "https://github.com/venuspcs/cybernas/releases/download/v1.0.0/CyberNAS-1.0.0-linux-x86_64.tar.gz",
+      "download_url": "https://github.com/venuspcs/cybernas/releases/download/v1.1.0/CyberNAS-1.1.0-linux-x86_64.tar.gz",
       "install_method": "Unpack the archive and run its installer for your user account",
       "update_check": {
         "method": "github-release",
         "repo": "venuspcs/cybernas",
-        "latest_version": "1.0.0"
+        "latest_version": "1.1.0"
       },
-      "sha256": "873d51c467928886d21940d294330c056dcf731752708e1b082b7e8f8041d525",
+      "sha256": "a32ae7d9f8182fbdb8a862fe552944ce6aed68f2ddcfaaa6778725b13575825d",
       "artifacts": [
         {
-          "name": "CyberNAS-1.0.0-linux-x86_64.tar.gz",
+          "name": "CyberNAS-1.1.0-linux-x86_64.tar.gz",
           "platform": "linux",
           "arch": "x86_64",
           "format": "tar-installer",
-          "url": "https://github.com/venuspcs/cybernas/releases/download/v1.0.0/CyberNAS-1.0.0-linux-x86_64.tar.gz",
-          "sha256": "873d51c467928886d21940d294330c056dcf731752708e1b082b7e8f8041d525",
-          "size": 87502
+          "url": "https://github.com/venuspcs/cybernas/releases/download/v1.1.0/CyberNAS-1.1.0-linux-x86_64.tar.gz",
+          "sha256": "a32ae7d9f8182fbdb8a862fe552944ce6aed68f2ddcfaaa6778725b13575825d",
+          "size": 89141
         },
         {
-          "name": "CyberNAS-1.0.0-linux-arm64.tar.gz",
+          "name": "CyberNAS-1.1.0-linux-arm64.tar.gz",
           "platform": "linux",
           "arch": "arm64",
           "format": "tar-installer",
-          "url": "https://github.com/venuspcs/cybernas/releases/download/v1.0.0/CyberNAS-1.0.0-linux-arm64.tar.gz",
-          "sha256": "d5ca2251289d7fa1066d14808eedbecf4f6ae2f89f7e555aa267aa31f233e38d",
-          "size": 87511
+          "url": "https://github.com/venuspcs/cybernas/releases/download/v1.1.0/CyberNAS-1.1.0-linux-arm64.tar.gz",
+          "sha256": "8bb67dd5af7fb46b3526f781fae6371cd468e14ca90ba751f151f5ac196e94d9",
+          "size": 89142
         },
         {
-          "name": "CyberNAS-1.0.0-raspberry-pi-5.tar.gz",
+          "name": "CyberNAS-1.1.0-raspberry-pi-5.tar.gz",
           "platform": "linux",
           "arch": "pi5",
           "format": "tar-installer",
-          "url": "https://github.com/venuspcs/cybernas/releases/download/v1.0.0/CyberNAS-1.0.0-raspberry-pi-5.tar.gz",
-          "sha256": "d432a3d2f630be34ca0809de3104dc781ef4296516ca94bc0078bcd4b479931e",
-          "size": 87517
+          "url": "https://github.com/venuspcs/cybernas/releases/download/v1.1.0/CyberNAS-1.1.0-raspberry-pi-5.tar.gz",
+          "sha256": "58c29792d4339036345397509a20451b9d85b2b84f4b4cd415d3cfa4d8a31ada",
+          "size": 89149
         }
       ],
       "license": "Free",
@@ -181,9 +181,9 @@
         "suite": true,
         "kind": "archive"
       },
-      "release_tag": "v1.0.0",
-      "release_url": "https://github.com/venuspcs/cybernas/releases/tag/v1.0.0",
-      "published_at": "2026-12-17T15:20:44Z",
+      "release_tag": "v1.1.0",
+      "release_url": "https://github.com/venuspcs/cybernas/releases/tag/v1.1.0",
+      "published_at": "2026-12-29T09:12:02Z",
       "prerelease": false
     },
     {
@@ -194,53 +194,44 @@
         "linux",
         "windows"
       ],
-      "version": "1.4.1",
+      "version": "1.5.0",
       "repo": "https://github.com/venuspcs/cybershield",
       "homepage": "https://www.veteranprepper.org/p/cybershield-10-free-security-for.html",
-      "download_url": "https://github.com/venuspcs/cybershield/releases/download/v1.4.1/CyberShield-1.4.1-x86_64.flatpak",
-      "install_method": "flatpak install --user ./CyberShield-1.4.1-x86_64.flatpak (Linux); run the setup exe (Windows)",
+      "download_url": "https://github.com/venuspcs/cybershield/releases/download/v1.5.0/CyberShield-1.5.0-x86_64.flatpak",
+      "install_method": "flatpak install --user ./CyberShield-1.5.0-x86_64.flatpak (Linux); run the setup exe (Windows)",
       "update_check": {
         "method": "github-release",
         "repo": "venuspcs/cybershield",
-        "latest_version": "1.4.1"
+        "latest_version": "1.5.0"
       },
-      "sha256": "76058c5aba220888f0947837693f559ece87b6019dcce037bba995559e6d335b",
+      "sha256": "6bb1ed53ba14960ddeec492fe275154736060fc2a49ef042dbff6b331464724e",
       "artifacts": [
         {
-          "name": "CyberShield-1.4.1-x86_64.flatpak",
+          "name": "CyberShield-1.5.0-x86_64.flatpak",
           "platform": "linux",
           "arch": "x86_64",
           "format": "flatpak-bundle",
-          "url": "https://github.com/venuspcs/cybershield/releases/download/v1.4.1/CyberShield-1.4.1-x86_64.flatpak",
-          "sha256": "76058c5aba220888f0947837693f559ece87b6019dcce037bba995559e6d335b",
-          "size": 51600264
+          "url": "https://github.com/venuspcs/cybershield/releases/download/v1.5.0/CyberShield-1.5.0-x86_64.flatpak",
+          "sha256": "6bb1ed53ba14960ddeec492fe275154736060fc2a49ef042dbff6b331464724e",
+          "size": 52346984
         },
         {
-          "name": "CyberShield-1.4.1-aarch64.flatpak",
-          "platform": "linux",
-          "arch": "aarch64",
-          "format": "flatpak-bundle",
-          "url": "https://github.com/venuspcs/cybershield/releases/download/v1.4.1/CyberShield-1.4.1-aarch64.flatpak",
-          "sha256": "f54dff214cd7346564d27a73268deeaf7ce6ea0905bc83ba9d2c50db6f07cd40",
-          "size": 49974064
-        },
-        {
-          "name": "CyberShield-1.4.1-windows-x64-setup.exe",
+          "name": "CyberShield-1.5.0-windows-x64.zip",
           "platform": "windows",
           "arch": "x64",
-          "format": "exe",
-          "url": "https://github.com/venuspcs/cybershield/releases/download/v1.4.1/CyberShield-1.4.1-windows-x64-setup.exe",
-          "sha256": "fd67fc72e64dbd43191b58b56da5559631c066aeeb2d01bdc675c26e57722eeb",
-          "size": 32346888
+          "format": "zip",
+          "url": "https://github.com/venuspcs/cybershield/releases/download/v1.5.0/CyberShield-1.5.0-windows-x64.zip",
+          "sha256": "579e13d5f310dc69db6b46299cf3323fd8f3f11a7bd65f7447f19aa7bcb01600",
+          "size": 43783795
         },
         {
-          "name": "CyberShield-1.4.1-windows-arm64-setup.exe",
+          "name": "CyberShield-1.5.0-windows-arm64.zip",
           "platform": "windows",
           "arch": "arm64",
-          "format": "exe",
-          "url": "https://github.com/venuspcs/cybershield/releases/download/v1.4.1/CyberShield-1.4.1-windows-arm64-setup.exe",
-          "sha256": "ed81739b4cd4bf8c6e08840858e246d504d25139f1700e801afcf92eec35f85e",
-          "size": 25330350
+          "format": "zip",
+          "url": "https://github.com/venuspcs/cybershield/releases/download/v1.5.0/CyberShield-1.5.0-windows-arm64.zip",
+          "sha256": "604b4fa0c0152ff39ad1b2aaaf03b0fdfcb0b09a65643021020f1f0a5e1a6b49",
+          "size": 36084053
         }
       ],
       "license": "Free",
@@ -250,9 +241,9 @@
         "kind": "flatpak",
         "flatpak_id": "io.github.venuspcs.CyberShield"
       },
-      "release_tag": "v1.4.1",
-      "release_url": "https://github.com/venuspcs/cybershield/releases/tag/v1.4.1",
-      "published_at": "2026-12-18T10:43:29Z",
+      "release_tag": "v1.5.0",
+      "release_url": "https://github.com/venuspcs/cybershield/releases/tag/v1.5.0",
+      "published_at": "2026-12-29T09:23:28Z",
       "prerelease": false
     },
     {
@@ -263,80 +254,80 @@
         "linux",
         "windows"
       ],
-      "version": "1.0.0",
+      "version": "1.1.0",
       "repo": "https://github.com/venuspcs/cybervault",
       "homepage": "https://github.com/venuspcs/cybervault",
-      "download_url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-linux-x86_64.tar.gz",
-      "install_method": "sudo apt install ./cybervault_1.0.0_amd64.deb, or unpack the portable archive and run ./launch-cybervault.sh",
+      "download_url": "https://github.com/venuspcs/cybervault/releases/download/v1.1.0/CyberVault-1.1.0-linux-x86_64.tar.gz",
+      "install_method": "sudo apt install ./cybervault_1.1.0_amd64.deb, or unpack the portable archive and run ./launch-cybervault.sh",
       "update_check": {
         "method": "github-release",
         "repo": "venuspcs/cybervault",
-        "latest_version": "1.0.0"
+        "latest_version": "1.1.0"
       },
-      "sha256": "3d3864843d2ebaeb926813533e60b038f5c44dccbd54233122763d6c326a5dbc",
+      "sha256": "9669640900f75d0cf23e96aa1fcab8662fadeac145736446a1c1568f98823a46",
       "artifacts": [
         {
-          "name": "cybervault_1.0.0_amd64.deb",
+          "name": "cybervault_1.1.0_amd64.deb",
           "platform": "linux",
           "arch": "amd64",
           "format": "deb",
-          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/cybervault_1.0.0_amd64.deb",
-          "sha256": "1845041a9d3545ef0b446e8f994d0399126f9be4417bf69a69c5e6461d41c448",
-          "size": 5767336
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.1.0/cybervault_1.1.0_amd64.deb",
+          "sha256": "2fadb6e9cabec7bbaea1b735335d9ac308b6e7b797c41675c9ed534f3126920d",
+          "size": 3471916
         },
         {
-          "name": "CyberVault-1.0.0-linux-x86_64.tar.gz",
+          "name": "CyberVault-1.1.0-linux-x86_64.tar.gz",
           "platform": "linux",
           "arch": "x86_64",
           "format": "tar-installer",
-          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-linux-x86_64.tar.gz",
-          "sha256": "3d3864843d2ebaeb926813533e60b038f5c44dccbd54233122763d6c326a5dbc",
-          "size": 10190321
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.1.0/CyberVault-1.1.0-linux-x86_64.tar.gz",
+          "sha256": "9669640900f75d0cf23e96aa1fcab8662fadeac145736446a1c1568f98823a46",
+          "size": 10193458
         },
         {
-          "name": "CyberVault-1.0.0-linux-arm64.tar.gz",
+          "name": "CyberVault-1.1.0-linux-arm64.tar.gz",
           "platform": "linux",
           "arch": "arm64",
           "format": "tar-installer",
-          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-linux-arm64.tar.gz",
-          "sha256": "a5bb035fdacfa280dbde130ad5d3998adde0ef1e28b11c3b6774a4a5e6c31fde",
-          "size": 9829953
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.1.0/CyberVault-1.1.0-linux-arm64.tar.gz",
+          "sha256": "69740250d43d0f29ed7657fedb5b84923ecc87b20a56fce8b412cfdfb8060627",
+          "size": 9830493
         },
         {
-          "name": "CyberVault-1.0.0-linux-x86_64-store.tar.gz",
+          "name": "CyberVault-1.1.0-linux-x86_64-store.tar.gz",
           "platform": "linux",
           "arch": "x86_64",
           "format": "tar-installer",
-          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-linux-x86_64-store.tar.gz",
-          "sha256": "d538d804a12379f3eebba54484af27f652549189fb782b7dd6f4f403a129bb1f",
-          "size": 10191042
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.1.0/CyberVault-1.1.0-linux-x86_64-store.tar.gz",
+          "sha256": "e43ee22c0ba389b0bb88707db70e9026850a6c16cef37ca287193b4556cd6420",
+          "size": 10193542
         },
         {
-          "name": "CyberVault-1.0.0-linux-arm64-store.tar.gz",
+          "name": "CyberVault-1.1.0-linux-arm64-store.tar.gz",
           "platform": "linux",
           "arch": "arm64",
           "format": "tar-installer",
-          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-linux-arm64-store.tar.gz",
-          "sha256": "1bad5c480bdf0518a4cdd26b60fc626eec6dbd40f1a1b6d6204ee4a763466253",
-          "size": 9831299
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.1.0/CyberVault-1.1.0-linux-arm64-store.tar.gz",
+          "sha256": "770a4cbe60a4f194147a2923b6afab9afc0545bcbc6f441f9047704736989f72",
+          "size": 9830541
         },
         {
-          "name": "CyberVault-1.0.0-windows-x64.zip",
+          "name": "CyberVault-1.1.0-windows-x64.zip",
           "platform": "windows",
           "arch": "x64",
           "format": "zip",
-          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-windows-x64.zip",
-          "sha256": "d6ec985b5276d116762f80f0be0a99dffcf8213726926768c3ec0090f259e85f",
-          "size": 10201944
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.1.0/CyberVault-1.1.0-windows-x64.zip",
+          "sha256": "180d66dea565a67b02379a081bb3a4b7d6a3d0c25990afbde6e9daea4c9523a5",
+          "size": 10205045
         },
         {
-          "name": "CyberVault-1.0.0-windows-arm64.zip",
+          "name": "CyberVault-1.1.0-windows-arm64.zip",
           "platform": "windows",
           "arch": "arm64",
           "format": "zip",
-          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.0.0/CyberVault-1.0.0-windows-arm64.zip",
-          "sha256": "bd3cf22aa74e872c0dd44c82c74e48dc80be927c9910988f42d140eb30d038a8",
-          "size": 9809105
+          "url": "https://github.com/venuspcs/cybervault/releases/download/v1.1.0/CyberVault-1.1.0-windows-arm64.zip",
+          "sha256": "9c02a1421ff7a629c98f2110a34c639d49a68455c6fbf56ab39bbbb570f70590",
+          "size": 9811982
         }
       ],
       "license": "Free",
@@ -345,9 +336,9 @@
         "suite": true,
         "kind": "archive"
       },
-      "release_tag": "v1.0.0",
-      "release_url": "https://github.com/venuspcs/cybervault/releases/tag/v1.0.0",
-      "published_at": "2026-12-26T16:16:55Z",
+      "release_tag": "v1.1.0",
+      "release_url": "https://github.com/venuspcs/cybervault/releases/tag/v1.1.0",
+      "published_at": "2026-12-29T09:13:33Z",
       "prerelease": false
     },
     {
@@ -407,26 +398,26 @@
       "platforms": [
         "linux"
       ],
-      "version": "0.1.0",
+      "version": "0.2.0",
       "repo": "https://github.com/venuspcs/linmuse",
       "homepage": "https://github.com/venuspcs/linmuse",
-      "download_url": "https://github.com/venuspcs/linmuse/releases/download/v0.1.0/ai.linmuse.LinMuse.flatpak",
+      "download_url": "https://github.com/venuspcs/linmuse/releases/download/v0.2.0/ai.linmuse.LinMuse.flatpak",
       "install_method": "flatpak install --user ./ai.linmuse.LinMuse.flatpak",
       "update_check": {
         "method": "github-release",
         "repo": "venuspcs/linmuse",
-        "latest_version": "0.1.0"
+        "latest_version": "0.2.0"
       },
-      "sha256": "05cf9f74419929adafea28117c66e839f52cfd6e44a76f876d3aaeb72df5f34c",
+      "sha256": "8956d91be927bc5d56ef17c69766d9585d72f2405e005a6e37abe5249ca9baae",
       "artifacts": [
         {
           "name": "ai.linmuse.LinMuse.flatpak",
           "platform": "linux",
           "arch": "x86_64",
           "format": "flatpak-bundle",
-          "url": "https://github.com/venuspcs/linmuse/releases/download/v0.1.0/ai.linmuse.LinMuse.flatpak",
-          "sha256": "05cf9f74419929adafea28117c66e839f52cfd6e44a76f876d3aaeb72df5f34c",
-          "size": 76917400
+          "url": "https://github.com/venuspcs/linmuse/releases/download/v0.2.0/ai.linmuse.LinMuse.flatpak",
+          "sha256": "8956d91be927bc5d56ef17c69766d9585d72f2405e005a6e37abe5249ca9baae",
+          "size": 77061752
         }
       ],
       "license": "Free",
@@ -436,9 +427,9 @@
         "kind": "flatpak",
         "flatpak_id": "ai.linmuse.LinMuse"
       },
-      "release_tag": "v0.1.0",
-      "release_url": "https://github.com/venuspcs/linmuse/releases/tag/v0.1.0",
-      "published_at": "2026-12-26T12:26:24Z",
+      "release_tag": "v0.2.0",
+      "release_url": "https://github.com/venuspcs/linmuse/releases/tag/v0.2.0",
+      "published_at": "2026-12-29T09:19:53Z",
       "prerelease": false
     },
     {
@@ -449,62 +440,53 @@
         "linux",
         "windows"
       ],
-      "version": "2.2.1",
+      "version": "2.3.0",
       "repo": "https://github.com/venuspcs/rootvault",
       "homepage": "https://www.veteranprepper.org/p/social-media-signature.html#rootvault",
-      "download_url": "https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-linux-x86_64.tar.gz",
+      "download_url": "https://github.com/venuspcs/rootvault/releases/download/v2.3.0/RootVault-2.3.0-linux-x86_64.tar.gz",
       "install_method": "Unpack the archive and run the installer (Linux); run the MSI (Windows)",
       "update_check": {
         "method": "github-release",
         "repo": "venuspcs/rootvault",
-        "latest_version": "2.2.1"
+        "latest_version": "2.3.0"
       },
-      "sha256": "ec5994359dbc5c1904ed1d1cd2c9f1c5c04cbcd1ecde1ee3a1fb1898031a78ae",
+      "sha256": "e231726f5d55de51df82e727183bfacccaa86fcb8e245095bf5b701aaa3db8ef",
       "artifacts": [
         {
-          "name": "RootVault-2.2.1-linux-x86_64.tar.gz",
+          "name": "RootVault-2.3.0-linux-x86_64.tar.gz",
           "platform": "linux",
           "arch": "x86_64",
           "format": "tar-installer",
-          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-linux-x86_64.tar.gz",
-          "sha256": "ec5994359dbc5c1904ed1d1cd2c9f1c5c04cbcd1ecde1ee3a1fb1898031a78ae",
-          "size": 145388334
+          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.3.0/RootVault-2.3.0-linux-x86_64.tar.gz",
+          "sha256": "e231726f5d55de51df82e727183bfacccaa86fcb8e245095bf5b701aaa3db8ef",
+          "size": 145379333
         },
         {
-          "name": "RootVault-2.2.1-linux-aarch64.tar.gz",
+          "name": "RootVault-2.3.0-linux-aarch64.tar.gz",
           "platform": "linux",
           "arch": "aarch64",
           "format": "tar-installer",
-          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-linux-aarch64.tar.gz",
-          "sha256": "60cfcddf276b4d008460b7cf9645c12d2d7a73beed7aa7d6d064a6339f547140",
-          "size": 146370858
+          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.3.0/RootVault-2.3.0-linux-aarch64.tar.gz",
+          "sha256": "b8c2eaac0d0f1632d91fb9487451f894657ba414a1bf7a892d99c66270cf1a16",
+          "size": 146362374
         },
         {
-          "name": "RootVault-2.2.1-cyberdeck-linux-x86_64.tar.gz",
+          "name": "RootVault-2.3.0-cyberdeck-linux-x86_64.tar.gz",
           "platform": "linux",
           "arch": "x86_64",
           "format": "tar-installer",
-          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-cyberdeck-linux-x86_64.tar.gz",
-          "sha256": "86477fef79d3e1e840ce63e4a99e6dc11187697aa21c11895e43c2a9bd776536",
-          "size": 145392001
+          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.3.0/RootVault-2.3.0-cyberdeck-linux-x86_64.tar.gz",
+          "sha256": "e231726f5d55de51df82e727183bfacccaa86fcb8e245095bf5b701aaa3db8ef",
+          "size": 145379333
         },
         {
-          "name": "RootVault-2.2.1-cyberdeck-linux-aarch64.tar.gz",
+          "name": "RootVault-2.3.0-cyberdeck-linux-aarch64.tar.gz",
           "platform": "linux",
           "arch": "aarch64",
           "format": "tar-installer",
-          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-cyberdeck-linux-aarch64.tar.gz",
-          "sha256": "c0fe016d6523c06fdddcc7917647a21eafe11aba6f9082d1941f215f5d881a88",
-          "size": 146373864
-        },
-        {
-          "name": "RootVault-2.2.1-win-x64.msi",
-          "platform": "windows",
-          "arch": "x64",
-          "format": "msi",
-          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.2.1/RootVault-2.2.1-win-x64.msi",
-          "sha256": "5ac82a7932417169217846e781a039fc66e133517cf213b1c887a4de9dc5e530",
-          "size": 191184896
+          "url": "https://github.com/venuspcs/rootvault/releases/download/v2.3.0/RootVault-2.3.0-cyberdeck-linux-aarch64.tar.gz",
+          "sha256": "b8c2eaac0d0f1632d91fb9487451f894657ba414a1bf7a892d99c66270cf1a16",
+          "size": 146362374
         }
       ],
       "license": "7-day free trial, $14.99 lifetime license",
@@ -513,9 +495,9 @@
         "suite": true,
         "kind": "archive"
       },
-      "release_tag": "v2.2.1",
-      "release_url": "https://github.com/venuspcs/rootvault/releases/tag/v2.2.1",
-      "published_at": "2026-12-26T14:51:42Z",
+      "release_tag": "v2.3.0",
+      "release_url": "https://github.com/venuspcs/rootvault/releases/tag/v2.3.0",
+      "published_at": "2026-12-29T09:31:33Z",
       "prerelease": false
     },
     {
@@ -765,7 +747,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/yHpOpnKCYx6tHMzx3f532",
         "status": 200,
-        "at": "2026-12-27T11:56:23-06:00"
+        "at": "2026-12-29T03:35:07-06:00"
       }
     },
     {
@@ -796,7 +778,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/JKsT95KRynua4YyATH5s9",
         "status": 200,
-        "at": "2026-12-27T11:56:23-06:00"
+        "at": "2026-12-29T03:35:08-06:00"
       }
     },
     {
@@ -827,7 +809,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/yy7QXqKDYurYyBeGqRJBR",
         "status": 200,
-        "at": "2026-12-27T11:56:24-06:00"
+        "at": "2026-12-29T03:35:08-06:00"
       }
     },
     {
@@ -858,7 +840,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/bq4aupojzcobECOjLvE72",
         "status": 200,
-        "at": "2026-12-27T11:56:24-06:00"
+        "at": "2026-12-29T03:35:08-06:00"
       }
     },
     {
@@ -889,7 +871,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/kLUNPo12JNsf-YBX5mvoC",
         "status": 200,
-        "at": "2026-12-27T11:56:24-06:00"
+        "at": "2026-12-29T03:35:08-06:00"
       }
     },
     {
@@ -920,7 +902,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/cE9CMEzmEuYQ44R6BHe6I",
         "status": 200,
-        "at": "2026-12-27T11:56:24-06:00"
+        "at": "2026-12-29T03:35:09-06:00"
       }
     },
     {
@@ -951,7 +933,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/pTNOZAFpLvRSIuxxSmO7C",
         "status": 200,
-        "at": "2026-12-27T11:56:25-06:00"
+        "at": "2026-12-29T03:35:09-06:00"
       }
     },
     {
@@ -962,45 +944,27 @@
         "linux",
         "windows"
       ],
-      "version": "1.0.1",
+      "version": "1.1.0",
       "repo": "https://github.com/venuspcs/free-ai-bots",
       "homepage": "https://www.veteranprepper.org/p/bots.html",
-      "download_url": "https://github.com/venuspcs/free-ai-bots/releases/download/news-aggregator-v1.0.1/NewsAggregator-1.0.0-x86_64.flatpak",
+      "download_url": "https://github.com/venuspcs/free-ai-bots/releases/download/news-aggregator-v1.1.0/NewsAggregator-1.1.0-x86_64.flatpak",
       "install_method": "flatpak install --user the Linux Flatpak, or run the Windows setup exe",
       "update_check": {
         "method": "github-release",
         "repo": "venuspcs/free-ai-bots",
         "tag_prefix": "news-aggregator-v",
-        "latest_version": "1.0.1"
+        "latest_version": "1.1.0"
       },
-      "sha256": "fbb9be2b7b0edb7f2bfc6955b148dcb5c20dad36e535325a860968dfcafcf0d7",
+      "sha256": "853fa03a62718de76b73967ed149efa7cba118c3ab39963b90735c7c832be85c",
       "artifacts": [
         {
-          "name": "NewsAggregator-1.0.0-x86_64.flatpak",
+          "name": "NewsAggregator-1.1.0-x86_64.flatpak",
           "platform": "linux",
           "arch": "x86_64",
           "format": "flatpak-bundle",
-          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/news-aggregator-v1.0.1/NewsAggregator-1.0.0-x86_64.flatpak",
-          "sha256": "fbb9be2b7b0edb7f2bfc6955b148dcb5c20dad36e535325a860968dfcafcf0d7",
-          "size": 70477488
-        },
-        {
-          "name": "NewsAggregator-Setup-1.0.1-x64.exe",
-          "platform": "windows",
-          "arch": "x64",
-          "format": "exe",
-          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/news-aggregator-v1.0.1/NewsAggregator-Setup-1.0.1-x64.exe",
-          "sha256": "36c6f082b16704b5d7f4fd9bf5321bbf9e14af533dd80e963571a753cf8468dc",
-          "size": 77749150
-        },
-        {
-          "name": "NewsAggregator-Setup-1.0.1-arm64.exe",
-          "platform": "windows",
-          "arch": "arm64",
-          "format": "exe",
-          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/news-aggregator-v1.0.1/NewsAggregator-Setup-1.0.1-arm64.exe",
-          "sha256": "c686205f74125b56cf703b6eb0ae20722f2d2fe4f6c9400bee93aed368359c9a",
-          "size": 26094881
+          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/news-aggregator-v1.1.0/NewsAggregator-1.1.0-x86_64.flatpak",
+          "sha256": "853fa03a62718de76b73967ed149efa7cba118c3ab39963b90735c7c832be85c",
+          "size": 52166768
         }
       ],
       "license": "Free",
@@ -1009,9 +973,9 @@
         "suite": true,
         "kind": "flatpak"
       },
-      "release_tag": "news-aggregator-v1.0.1",
-      "release_url": "https://github.com/venuspcs/free-ai-bots/releases/tag/news-aggregator-v1.0.1",
-      "published_at": "2026-12-15T14:55:52Z",
+      "release_tag": "news-aggregator-v1.1.0",
+      "release_url": "https://github.com/venuspcs/free-ai-bots/releases/tag/news-aggregator-v1.1.0",
+      "published_at": "2026-12-29T09:27:51Z",
       "prerelease": false
     },
     {
@@ -1042,7 +1006,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/dH5CZQmbJz6h_XJH8trBT",
         "status": 200,
-        "at": "2026-12-27T11:56:25-06:00"
+        "at": "2026-12-29T03:35:09-06:00"
       }
     },
     {
@@ -1053,45 +1017,27 @@
         "linux",
         "windows"
       ],
-      "version": "1.0.0",
+      "version": "1.1.0",
       "repo": "https://github.com/venuspcs/free-ai-bots",
       "homepage": "https://www.veteranprepper.org/p/bots.html",
-      "download_url": "https://github.com/venuspcs/free-ai-bots/releases/download/savings-finder-v1.0.0/SavingsFinder-1.0.0-x86_64.flatpak",
+      "download_url": "https://github.com/venuspcs/free-ai-bots/releases/download/savings-finder-v1.1.0/SavingsFinder-1.1.0-x86_64.flatpak",
       "install_method": "flatpak install --user the Linux Flatpak, or run the Windows setup exe",
       "update_check": {
         "method": "github-release",
         "repo": "venuspcs/free-ai-bots",
         "tag_prefix": "savings-finder-v",
-        "latest_version": "1.0.0"
+        "latest_version": "1.1.0"
       },
-      "sha256": "f99dccea977fd9bd6de8307a412b1c48ac8248d3a612494c1b65da26d648afab",
+      "sha256": "e9a300eedce36e250e32af15862e18ca20daecae56645a8bc929d2225ebfb81e",
       "artifacts": [
         {
-          "name": "SavingsFinder-1.0.0-x86_64.flatpak",
+          "name": "SavingsFinder-1.1.0-x86_64.flatpak",
           "platform": "linux",
           "arch": "x86_64",
           "format": "flatpak-bundle",
-          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/savings-finder-v1.0.0/SavingsFinder-1.0.0-x86_64.flatpak",
-          "sha256": "f99dccea977fd9bd6de8307a412b1c48ac8248d3a612494c1b65da26d648afab",
-          "size": 70521888
-        },
-        {
-          "name": "SavingsFinder-Setup-1.0.0-x64.exe",
-          "platform": "windows",
-          "arch": "x64",
-          "format": "exe",
-          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/savings-finder-v1.0.0/SavingsFinder-Setup-1.0.0-x64.exe",
-          "sha256": "5a1b41f7e6f3b86aaaa42a370e2b4ccff5618b6c86f4f6a30d3e59212aeb05bb",
-          "size": 77586070
-        },
-        {
-          "name": "SavingsFinder-Setup-1.0.0-arm64.exe",
-          "platform": "windows",
-          "arch": "arm64",
-          "format": "exe",
-          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/savings-finder-v1.0.0/SavingsFinder-Setup-1.0.0-arm64.exe",
-          "sha256": "40125495e3fded97357953dca7334f10db6438579a38901f05a9055dd4df06f9",
-          "size": 25873303
+          "url": "https://github.com/venuspcs/free-ai-bots/releases/download/savings-finder-v1.1.0/SavingsFinder-1.1.0-x86_64.flatpak",
+          "sha256": "e9a300eedce36e250e32af15862e18ca20daecae56645a8bc929d2225ebfb81e",
+          "size": 52199096
         }
       ],
       "license": "Free",
@@ -1100,9 +1046,9 @@
         "suite": true,
         "kind": "flatpak"
       },
-      "release_tag": "savings-finder-v1.0.0",
-      "release_url": "https://github.com/venuspcs/free-ai-bots/releases/tag/savings-finder-v1.0.0",
-      "published_at": "2026-12-15T14:56:35Z",
+      "release_tag": "savings-finder-v1.1.0",
+      "release_url": "https://github.com/venuspcs/free-ai-bots/releases/tag/savings-finder-v1.1.0",
+      "published_at": "2026-12-29T09:28:16Z",
       "prerelease": false
     },
     {
@@ -1133,7 +1079,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/Vg9xr7DaUm4Ugs7BvmmAV",
         "status": 200,
-        "at": "2026-12-27T11:56:26-06:00"
+        "at": "2026-12-29T03:35:10-06:00"
       }
     },
     {
@@ -1164,7 +1110,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/E-QnTP06ULAY9iZzBJXYE",
         "status": 200,
-        "at": "2026-12-27T11:56:26-06:00"
+        "at": "2026-12-29T03:35:10-06:00"
       }
     },
     {
@@ -1195,7 +1141,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/Xa3YvFBzmCfo9EaiBms5L",
         "status": 200,
-        "at": "2026-12-27T11:56:27-06:00"
+        "at": "2026-12-29T03:35:11-06:00"
       }
     },
     {
@@ -1226,7 +1172,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/fdMyvb4eBJvQeFMeiq4Uu",
         "status": 200,
-        "at": "2026-12-27T11:56:27-06:00"
+        "at": "2026-12-29T03:35:11-06:00"
       }
     },
     {
@@ -1257,7 +1203,7 @@
       "link_checked": {
         "url": "https://x.ai/bot/rg_wKvCztPlktXIWnp_pJ",
         "status": 200,
-        "at": "2026-12-27T11:56:27-06:00"
+        "at": "2026-12-29T03:35:11-06:00"
       }
     }
   ]

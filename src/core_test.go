@@ -29,7 +29,7 @@ func TestVersionSingleSource(t *testing.T) {
 	if strings.TrimSpace(string(root)) != strings.TrimSpace(string(src)) {
 		t.Fatalf("src/VERSION %q differs from VERSION %q", src, root)
 	}
-	if Version() != strings.TrimSpace(string(root)) || Version() != "1.0.0" {
+	if Version() != strings.TrimSpace(string(root)) || Version() != "1.1.0" {
 		t.Fatalf("Version() = %q", Version())
 	}
 }
@@ -157,7 +157,7 @@ func TestCyberdeckCategoryWindowsOnly(t *testing.T) {
 			t.Errorf("Linux/Android-only release %s shows in the Windows Cyberdeck category", id)
 		}
 	}
-	for _, id := range []string{"aime", "rootvault", "cyberdeck-os", "social-media-signature", "bot-homestead-helper", "bot-news-aggregator"} {
+	for _, id := range []string{"aime", "cybershield", "cybervault", "cyberdeck-os", "social-media-signature", "bot-homestead-helper"} {
 		if _, ok := seen[id]; !ok {
 			t.Errorf("%s missing from the Cyberdeck category", id)
 		}
@@ -308,7 +308,7 @@ func TestUpdatesDiff(t *testing.T) {
 	t.Setenv("WCAS_MOCK_WINGET", "1")
 	f, _ := LoadFeed()
 	saveLedgerEntry("aime", &LedgerEntry{Version: "3.4.0"})
-	saveLedgerEntry("rootvault", &LedgerEntry{Version: "2.2.1"})
+	saveLedgerEntry("rootvault", &LedgerEntry{Version: "2.3.0"})
 	items := CyberdeckItems(f, "x64")
 	wc, _ := LoadWingetCatalog()
 	ws := RefreshWinget(wc)
@@ -321,7 +321,7 @@ func TestUpdatesDiff(t *testing.T) {
 		t.Errorf("AIME 3.4.0 -> 3.5.0 not an update: %+v", r)
 	}
 	if r := got["cyberdeckrootvault"]; r.Status != "current" {
-		t.Errorf("RootVault 2.2.1 should be current: %+v", r)
+		t.Errorf("RootVault 2.3.0 should be current: %+v", r)
 	}
 	if r := got["wingetMicrosoft.VisualStudioCode"]; r.Status != "update" || r.Latest != "1.97.1" {
 		t.Errorf("VS Code winget update missing: %+v", r)

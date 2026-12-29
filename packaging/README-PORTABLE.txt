@@ -1,4 +1,4 @@
-Cyberdeck App Store for Windows 1.0.0 (portable)
+Cyberdeck App Store for Windows 1.1.0 (portable)
 
 1. Unzip this folder anywhere, for example %LOCALAPPDATA%\Programs\Cyberdeck App Store for Windows.
 2. Open CyberdeckAppStoreWindows.exe. It opens in a Microsoft Edge app window.
